@@ -12,7 +12,7 @@ function Nav() {
 
   return <header className="absolute inset-x-0 top-0 z-20 px-5 md:px-12">
     <nav aria-label="Main navigation" className="container-wide flex h-24 items-center justify-between border-b border-white/15">
-      <a href="#top" onClick={closeMenu} className="brand-script text-6xl text-[#AEA295] transition-colors hover:text-[#F2EBDD]">Olivia<span className="text-[#a87958]">.</span></a>
+      <a href="#top" onClick={closeMenu} className="brand-script text-6xl text-[#AEA295] transition-colors hover:text-[#F2EBDD]">Olivia<span className="text-[#a87958]">.</span><br/></a>
       <div className="hidden items-center gap-9 md:flex">
         {links.map(([label, href]) => <a key={label} href={href} className="text-[.68rem] uppercase tracking-[.18em] text-[#c6c0b5] transition hover:text-white">{label}</a>)}
       </div>
@@ -34,12 +34,12 @@ function Hero() {
   return <section id="top" className="grain relative min-h-[780px] overflow-hidden bg-[#10120f] px-5 pb-20 pt-36 md:min-h-[850px] md:px-12 md:pt-40">
     <div className="container-wide relative grid min-h-[650px] items-center gap-10 md:grid-cols-[1.05fr_.95fr]">
       <div className="relative z-10 max-w-[700px]">
-        <div className="eyebrow reveal mb-8 flex items-center gap-3"><span className="h-px w-9 bg-[#a87958]"/> Education · Inclusion · Impact</div>
+        <div className="eyebrow reveal mb-8 flex items-center gap-3"><span className="h-px w-9 bg-[#a87958]"/> Education · Inclusion · Impact <span className="h-px w-9 bg-[#a87958]"/></div>
         <h1 className="font-display reveal delay-1 text-[clamp(4rem,8.6vw,8.3rem)] leading-[.94] tracking-[-.055em]">Every learner<br/>deserves to <em className="font-normal text-[#b28a6c]">belong.</em></h1>
         <p className="reveal delay-2 mt-8 max-w-[430px] text-sm leading-7 text-[#b6b2a8] md:text-base">I’m Olivia — a Special Needs Education graduate with a passion for inclusive learning, learner development and creating environments where every individual can thrive.</p>
         <div className="reveal delay-2 mt-10 flex flex-wrap items-center gap-6">
           <a href="#about" className="group inline-flex items-center gap-4 rounded-full bg-[#c86f4c] px-6 py-4 text-[.68rem] font-semibold uppercase tracking-[.14em] text-[#171914] transition hover:bg-[#c6b5a1]">Discover my story <ArrowUpRight size={15} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a>
-          <a href="#journey" className="text-[.68rem] uppercase tracking-[.15em] text-[#c4beb3] hover:text-white">View my journey</a>
+          <a href="#journey" className="text-[.68rem] uppercase tracking-[.15em] text-[#c4beb3] hover:underline hover:text-white">View my journey</a>
         </div>
       </div>
       <div className="relative mx-auto mt-5 w-full max-w-[490px] md:mt-0 md:justify-self-end">
@@ -48,9 +48,9 @@ function Hero() {
           <img src="/images/portrait1.jpg" alt="Olivia, a Special Needs Education graduate" className="h-full w-full object-cover"/>
         </div>
         <div className="absolute -bottom-5 -left-2 max-w-[220px] border border-white/15 bg-[#1b1e18] p-5 shadow-2xl md:-left-12 md:bottom-8">
-          <Sparkles size={17} className="mb-3 text-[#b28a6c]"/>
+          
           <p className="font-display text-xl leading-snug">“Education should make room for every kind of mind.”</p>
-          <p className="mt-3 text-[.58rem] uppercase tracking-[.18em] text-[#a9a397]">A guiding belief</p>
+          <p className="mt-3 text-[.58rem] uppercase tracking-[.18em] text-[#a9a397]">Personal motto</p>
         </div>
         <div className="absolute -right-1 top-10 hidden -rotate-90 text-[.58rem] font-bold uppercase tracking-[.28em] text-[#ffffff] md:block">A practice rooted in empathy</div>
       </div>
@@ -113,9 +113,9 @@ function Expertise() {
 function Journey() {
   // Draft experience details: confirm titles, institutions and exact dates with Olivia before publishing.
   const items = [
-    ['2025', 'Teaching Practice', 'St. George’s Junior School', 'Developed practical classroom experience and supported learners with diverse educational needs.'],
-    ['2024', 'Teaching Experience', 'Kenyatta Secondary School, Thika', 'Gained experience in classroom instruction, learner engagement and educational support.'],
-    ['2023', 'Professional Attachment', 'Rean Junior School', 'An early opportunity to connect academic learning with the realities of school practice.'],
+    ['2025', 'Teaching Practice', <a href="https://sites.google.com/view/st-georges-comprehensive/?pli=1&authuser=0/" target="_blank" rel="noopener noreferrer">St. George’s Junior School →</a>, 'Developed practical classroom experience and supported learners with diverse educational needs.'],
+    ['2024', 'Teaching Experience', <a href="https://www.secondarykenyatta.ac.ke/" target="_blank" rel="noopener noreferrer">Kenyatta Secondary School, Thika →</a>, 'Gained experience in classroom instruction, learner engagement and educational support.'],
+    ['2023', 'Professional Attachment', <a href="https://rean-junior-school.edu.ke/" target="_blank" rel="noopener noreferrer">Rean Junior School →</a>, 'An early opportunity to connect academic learning with the realities of school practice.'],
   ]
   return <section id="journey" className="section-pad bg-[#d9d1c4] text-[#20221c]">
     <div className="container-wide grid gap-14 md:grid-cols-[.8fr_1.2fr] md:gap-24">
@@ -163,12 +163,15 @@ function Community() {
 
 function Contact() {
   // Add Olivia's verified professional email here when she provides it.
-  const contactEmail = ''
-  return <footer id="contact" className="bg-[#eee9df] px-5 py-20 text-[#20221c] md:px-12 md:py-28">
+  const contactEmail = 'chepkemoiolivia67@gmail.com'
+  return <footer id="contact" className="bg-[#eee9df] px-5 pt-20 pb-8 text-[#20221c] md:px-12 md:pt-28 md:pb-10">
     <div className="container-wide">
-      <p className="eyebrow !text-[#8b684e]">A conversation can start anywhere</p>
+      <p className="eyebrow !text-[#8b684e]">The future starts here</p>
       <div className="mt-6 flex flex-col justify-between gap-10 md:flex-row md:items-end"><h2 className="font-display max-w-[750px] text-6xl leading-[.98] tracking-[-.05em] md:text-8xl">Let's make room<br/>for <em className="font-normal text-[#96765e]">possibility.</em></h2>{contactEmail ? <a href={`mailto:${contactEmail}`} className="group inline-flex w-fit items-center gap-4 border-b border-[#8d6c52] pb-3 text-[.68rem] font-semibold uppercase tracking-[.16em]">Get in touch <ArrowUpRight size={16} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a> : <p className="max-w-[230px] border-b border-[#b9b0a2] pb-3 text-[.68rem] uppercase leading-6 tracking-[.12em] text-[#777368]">Professional contact details coming soon</p>}</div>
-      <div className="mt-20 flex flex-col justify-between gap-5 border-t border-[#b9b0a2] pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#777368] md:flex-row"><a href="#top" className="font-display text-xl tracking-[.08em] text-[#20221c]">OLIVIA.</a><span>Special Needs Education · Kenya</span><span>© {new Date().getFullYear()} Olivia. All rights reserved.</span></div>
+      <div className="mt-20 flex flex-col justify-between gap-5 border-t border-[#b9b0a2] pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#777368] md:flex-row"><a href="#top" className="font-display text-xl tracking-[.08em] text-[#20221c]">OLIVIA.</a><span>Special Needs Education · Kenya</span><span>© {new Date().getFullYear()}   Powered by{" "}
+  <a href="https://joseph-workbench.netlify.app/#top" target="_blank" rel="noopener noreferrer" className='text-xl'>
+    <strong>JW.</strong>
+  </a></span></div>
     </div>
   </footer>
 }
