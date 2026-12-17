@@ -1,4 +1,9 @@
 @import "tailwindcss";
+<<<<<<< Updated upstream
+=======
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive&display=swap');
+>>>>>>> Stashed changes
 
 :root {
   font-family: 'DM Sans', sans-serif;
@@ -36,7 +41,7 @@ button { font: inherit; }
 .brand-script {
   font-family: 'Edu NSW ACT Cursive', cursive;
   font-optical-sizing: auto;
-  font-weight: 600;
+  font-weight: 400;
   font-style: normal;
   letter-spacing: -.04em;
   line-height: 1;
