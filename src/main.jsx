@@ -62,26 +62,32 @@ function Hero() {
 }
 
 function About() {
-  return <section id="about" className="section-pad bg-[#eee9df] text-[#20221c]">
-    <div className="container-wide grid gap-14 md:grid-cols-[.8fr_1.2fr] md:gap-24">
+  return <section id="about" className="relative isolate min-h-[680px] overflow-hidden bg-[#10120f] text-[#eee9df]">
+    <div
+      aria-hidden="true"
+      className="absolute inset-0 -z-20 bg-cover bg-center md:bg-fixed"
+      style={{ backgroundImage: `url("${classroom}")` }}
+    />
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#10120f]/80" />
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#10120f]/90 via-[#10120f]/65 to-[#10120f]/80" />
+    <div className="container-wide grid min-h-[680px] items-center gap-12 px-5 py-24 md:grid-cols-[.8fr_1.2fr] md:gap-24 md:px-12 md:py-32">
       <div>
-        <p className="eyebrow !text-[#8b684e]">01 — A little about me</p>
-        <h2 className="font-display mt-6 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Learning is<br/><em className="font-normal text-[#96765e]">personal.</em></h2>
-        <div className="mt-12 aspect-[4/5] max-w-[330px] overflow-hidden rounded-t-full bg-[#d6cfc1]"><img src={classroom} alt="A learning environment" className="h-full w-full object-cover"/></div>
+        <p className="eyebrow">01 — A little about me</p>
+        <h2 className="font-display mt-6 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Learning is<br/><em className="font-normal text-[#c6a78c]">personal.</em></h2>
+        <div className="mt-10 h-px w-16 bg-[#b28a6c]" />
       </div>
       <div className="flex flex-col justify-center">
-        <p className="font-display text-2xl leading-relaxed md:text-[2rem]">I believe meaningful education begins when we recognise the individual behind every learning journey.</p>
-        <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#65645b]">
+        <p className="font-display text-2xl leading-relaxed text-[#f1ece3] md:text-[2rem]">I believe meaningful education begins when we recognise the individual behind every learning journey.</p>
+        <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#d0c9bd]">
           <p>My academic background is in Special Needs Education, with a specialisation in Emotional and Behavioural Disorders. I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
           <p>Through teaching practice and school experience, I have developed an interest in individualised learning support, positive behaviour approaches, collaboration with families and the practical work of making education more accessible.</p>
           <p>This portfolio brings together the experiences, skills and ideas that continue to shape my journey in education.</p>
         </div>
-        <a href="#journey" className="mt-10 inline-flex w-fit items-center gap-4 border-b border-[#8d6c52] pb-3 text-[.65rem] font-semibold uppercase tracking-[.17em] text-[#5c4838]">Explore my journey <ArrowUpRight size={15}/></a>
+        <a href="#journey" className="mt-10 inline-flex w-fit items-center gap-4 border-b border-[#c6a78c] pb-3 text-[.65rem] font-semibold uppercase tracking-[.17em] text-[#eee9df] transition hover:text-[#c6a78c]">Explore my journey <ArrowUpRight size={15}/></a>
       </div>
     </div>
   </section>
 }
-
 const expertise = [
   ['01', 'Inclusive education', 'Creating learning environments that recognise diversity and support meaningful participation.'],
   ['02', 'Individualised support', 'Understanding learner needs and contributing to appropriate, responsive learning plans.'],
