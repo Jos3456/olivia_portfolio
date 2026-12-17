@@ -105,7 +105,9 @@ function Expertise() {
 }
 
 function Journey() {
-  // Draft experience details: confirm titles, institutions and exact dates with Olivia before publishing.\n  const items = [\n    ['2025', 'Teaching Practice', 'St. George’s Junior School', 'Developed practical classroom experience and supported learners with diverse educational needs.'],
+  // Draft experience details: confirm titles, institutions and exact dates with Olivia before publishing.
+  const items = [
+    ['2025', 'Teaching Practice', 'St. George’s Junior School', 'Developed practical classroom experience and supported learners with diverse educational needs.'],
     ['2024', 'Teaching Experience', 'Kenyatta Secondary School, Thika', 'Gained experience in classroom instruction, learner engagement and educational support.'],
     ['2023', 'Professional Attachment', 'Rean Junior School', 'An early opportunity to connect academic learning with the realities of school practice.'],
   ]
@@ -153,7 +155,10 @@ function Community() {
   </section>
 }
 
-function Contact() {\n  // Add Olivia's verified professional email here when she provides it.\n  const contactEmail = ''\n  return <footer id="contact" className="bg-[#eee9df] px-5 py-20 text-[#20221c] md:px-12 md:py-28">
+function Contact() {
+  // Add Olivia's verified professional email here when she provides it.
+  const contactEmail = ''
+  return <footer id="contact" className="bg-[#eee9df] px-5 py-20 text-[#20221c] md:px-12 md:py-28">
     <div className="container-wide">
       <p className="eyebrow !text-[#8b684e]">A conversation can start anywhere</p>
       <div className="mt-6 flex flex-col justify-between gap-10 md:flex-row md:items-end"><h2 className="font-display max-w-[750px] text-6xl leading-[.98] tracking-[-.05em] md:text-8xl">Let's make room<br/>for <em className="font-normal text-[#96765e]">possibility.</em></h2>{contactEmail ? <a href={`mailto:${contactEmail}`} className="group inline-flex w-fit items-center gap-4 border-b border-[#8d6c52] pb-3 text-[.68rem] font-semibold uppercase tracking-[.16em]">Get in touch <ArrowUpRight size={16} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a> : <p className="max-w-[230px] border-b border-[#b9b0a2] pb-3 text-[.68rem] uppercase leading-6 tracking-[.12em] text-[#777368]">Professional contact details coming soon</p>}</div>
