@@ -1,23 +1,32 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { ArrowDown, ArrowUpRight, Menu, Sparkles } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Menu, X, Sparkles } from 'lucide-react'
 import './index.css'
 
-const portrait = 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=85'
 const classroom = 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85'
 
 function Nav() {
-  const links = [['About', '#about'], ['Expertise', '#expertise'], ['Journey', '#journey'], ['Contact', '#contact']]
+  const [menuOpen, setMenuOpen] = useState(false)
+  const links = [['About', '#about'], ['Expertise', '#expertise'], ['Journey', '#journey'], ['Projects', '#projects'], ['Contact', '#contact']]
+  const closeMenu = () => setMenuOpen(false)
+
   return <header className="absolute inset-x-0 top-0 z-20 px-5 md:px-12">
-    <nav className="container-wide flex h-24 items-center justify-between border-b border-white/15">
-      <a href="#top" className="text-5xl text-[#AEA295] hover:text-[#F2EBDD] transition-colors edu-nsw-act-cursive-1"
-  style={{ fontFamily: "'Edu NSW ACT Cursive', cursive" }}>OLIVIA<span className="text-[#a87958]">.</span></a>
+    <nav aria-label="Main navigation" className="container-wide flex h-24 items-center justify-between border-b border-white/15">
+      <a href="#top" onClick={closeMenu} className="brand-script text-6xl text-[#AEA295] transition-colors hover:text-[#F2EBDD]">Olivia<span className="text-[#a87958]">.</span></a>
       <div className="hidden items-center gap-9 md:flex">
         {links.map(([label, href]) => <a key={label} href={href} className="text-[.68rem] uppercase tracking-[.18em] text-[#c6c0b5] transition hover:text-white">{label}</a>)}
       </div>
       <a href="#contact" className="hidden items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] transition hover:bg-[#c6b5a1] hover:text-[#c86f4c] md:flex">Let's connect <ArrowUpRight size={13}/></a>
-      <a href="#contact" aria-label="Go to contact" className="text-[#eee9df] md:hidden"><Menu size={22}/></a>
+      <button type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(open => !open)} className="rounded-full border border-white/20 p-3 text-[#eee9df] transition hover:bg-white/10 md:hidden">
+        {menuOpen ? <X size={20}/> : <Menu size={20}/>}
+      </button>
     </nav>
+    <div id="mobile-navigation" className={`${menuOpen ? 'block' : 'hidden'} border-b border-white/15 bg-[#171a15] px-6 py-5 md:hidden`}>
+      <div className="flex flex-col">
+        {links.map(([label, href]) => <a key={label} href={href} onClick={closeMenu} className="border-b border-white/10 py-4 text-xs uppercase tracking-[.18em] text-[#d4cec2] transition hover:text-[#c6a78c]">{label}</a>)}
+        <a href="#contact" onClick={closeMenu} className="mt-5 inline-flex w-fit items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] text-[#171914]">Let's connect <ArrowUpRight size={13}/></a>
+      </div>
+    </div>
   </header>
 }
 
@@ -96,8 +105,7 @@ function Expertise() {
 }
 
 function Journey() {
-  const items = [
-    ['2025', 'Teaching Practice', 'St. George’s Junior School', 'Developed practical classroom experience and supported learners with diverse educational needs.'],
+  // Draft experience details: confirm titles, institutions and exact dates with Olivia before publishing.\n  const items = [\n    ['2025', 'Teaching Practice', 'St. George’s Junior School', 'Developed practical classroom experience and supported learners with diverse educational needs.'],
     ['2024', 'Teaching Experience', 'Kenyatta Secondary School, Thika', 'Gained experience in classroom instruction, learner engagement and educational support.'],
     ['2023', 'Professional Attachment', 'Rean Junior School', 'An early opportunity to connect academic learning with the realities of school practice.'],
   ]
@@ -105,7 +113,32 @@ function Journey() {
     <div className="container-wide grid gap-14 md:grid-cols-[.8fr_1.2fr] md:gap-24">
       <div><p className="eyebrow !text-[#8b684e]">03 — The path so far</p><h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">A journey<br/>of <em className="font-normal text-[#96765e]">learning.</em></h2><p className="mt-7 max-w-[320px] text-sm leading-7 text-[#68665d]">Each experience has helped shape my understanding of learners, classrooms and the possibilities of inclusive education.</p></div>
       <div className="border-t border-[#9f9688]">
-        {items.map(([year, role, place, detail]) => <article key={year} className="grid grid-cols-[65px_1fr] gap-5 border-b border-[#9f9688] py-8 md:grid-cols-[90px_1fr] md:py-10"><span className="pt-1 text-xs tracking-[.14em] text-[#8b684e]">{year}</span><div><h3 className="font-display text-2xl md:text-3xl">{role}</h3><p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p><p className="mt-4 max-w-[450px] text-sm leading-7 text-[#68665d]">{detail}</p></div></article>)}
+        {items.map(([year, role, place, detail]) => <article key={`${year}-${role}`} className="grid grid-cols-[65px_1fr] gap-5 border-b border-[#9f9688] py-8 md:grid-cols-[90px_1fr] md:py-10"><span className="pt-1 text-xs tracking-[.14em] text-[#8b684e]">{year}</span><div><h3 className="font-display text-2xl md:text-3xl">{role}</h3><p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p><p className="mt-4 max-w-[450px] text-sm leading-7 text-[#68665d]">{detail}</p></div></article>)}
+      </div>
+    </div>
+  </section>
+}
+
+function Projects() {
+  const projects = [
+    ['01', 'Individualised Education Plan', 'An anonymised sample showing how learner strengths, needs and support strategies can be organised.'],
+    ['02', 'Learning intervention resource', 'A practical example of a literacy or learning-support activity, with its intended outcomes.'],
+    ['03', 'Reflective teaching practice', 'A short reflection on adapting instruction and supporting participation in a diverse classroom.'],
+  ]
+
+  return <section id="projects" className="section-pad bg-[#eee9df] text-[#20221c]">
+    <div className="container-wide">
+      <div className="flex flex-col justify-between gap-7 md:flex-row md:items-end">
+        <div><p className="eyebrow !text-[#8b684e]">04 — Selected work</p><h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Ideas into <em className="font-normal text-[#96765e]">practice.</em></h2></div>
+        <p className="max-w-[340px] text-sm leading-7 text-[#68665d]">A space for selected academic work and practical examples of inclusive education. Samples will be added after they have been reviewed and anonymised.</p>
+      </div>
+      <div className="mt-14 grid gap-4 md:grid-cols-3">
+        {projects.map(([number, title, description]) => <article key={number} className="flex min-h-[270px] flex-col border border-[#b9b0a2] bg-[#e6dfd3] p-7 transition hover:-translate-y-1 hover:bg-[#e1d7c9] md:p-8">
+          <span className="text-xs tracking-[.16em] text-[#8b684e]">{number}</span>
+          <h3 className="font-display mt-10 text-2xl leading-snug">{title}</h3>
+          <p className="mt-4 text-sm leading-7 text-[#68665d]">{description}</p>
+          <span className="mt-auto pt-8 text-[.58rem] font-semibold uppercase tracking-[.16em] text-[#8b684e]">Sample to be added</span>
+        </article>)}
       </div>
     </div>
   </section>
@@ -114,24 +147,23 @@ function Journey() {
 function Community() {
   return <section className="section-pad bg-[#10120f]">
     <div className="container-wide grid items-center gap-12 md:grid-cols-2">
-      <div><p className="eyebrow">04 — Beyond the classroom</p><h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-6xl">Learning through <em className="font-normal text-[#b28a6c]">community.</em></h2><p className="mt-7 max-w-[480px] text-sm leading-8 text-[#aaa69a]">I value opportunities to contribute, learn from others and take part in initiatives that support young people and their communities.</p></div>
+      <div><p className="eyebrow">05 — Beyond the classroom</p><h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-6xl">Learning through <em className="font-normal text-[#b28a6c]">community.</em></h2><p className="mt-7 max-w-[480px] text-sm leading-8 text-[#aaa69a]">I value opportunities to contribute, learn from others and take part in initiatives that support young people and their communities.</p></div>
       <div className="border border-white/15 bg-[#191c16] p-8 md:p-12"><p className="text-[.62rem] uppercase tracking-[.2em] text-[#b28a6c]">Youth volunteering</p><h3 className="font-display mt-5 text-4xl">Elysium+</h3><p className="mt-4 text-sm leading-7 text-[#aaa69a]">Youth volunteer</p><p className="mt-6 border-t border-white/15 pt-6 text-sm leading-7 text-[#aaa69a]">An opportunity to engage beyond academic settings, contribute to community activities and continue growing through service.</p></div>
     </div>
   </section>
 }
 
-function Contact() {
-  return <footer id="contact" className="bg-[#eee9df] px-5 py-20 text-[#20221c] md:px-12 md:py-28">
+function Contact() {\n  // Add Olivia's verified professional email here when she provides it.\n  const contactEmail = ''\n  return <footer id="contact" className="bg-[#eee9df] px-5 py-20 text-[#20221c] md:px-12 md:py-28">
     <div className="container-wide">
       <p className="eyebrow !text-[#8b684e]">A conversation can start anywhere</p>
-      <div className="mt-6 flex flex-col justify-between gap-10 md:flex-row md:items-end"><h2 className="font-display max-w-[750px] text-6xl leading-[.98] tracking-[-.05em] md:text-8xl">Let's make room<br/>for <em className="font-normal text-[#96765e]">possibility.</em></h2><a href="mailto:hello@example.com" className="group inline-flex w-fit items-center gap-4 border-b border-[#8d6c52] pb-3 text-[.68rem] font-semibold uppercase tracking-[.16em]">Get in touch <ArrowUpRight size={16} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a></div>
+      <div className="mt-6 flex flex-col justify-between gap-10 md:flex-row md:items-end"><h2 className="font-display max-w-[750px] text-6xl leading-[.98] tracking-[-.05em] md:text-8xl">Let's make room<br/>for <em className="font-normal text-[#96765e]">possibility.</em></h2>{contactEmail ? <a href={`mailto:${contactEmail}`} className="group inline-flex w-fit items-center gap-4 border-b border-[#8d6c52] pb-3 text-[.68rem] font-semibold uppercase tracking-[.16em]">Get in touch <ArrowUpRight size={16} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a> : <p className="max-w-[230px] border-b border-[#b9b0a2] pb-3 text-[.68rem] uppercase leading-6 tracking-[.12em] text-[#777368]">Professional contact details coming soon</p>}</div>
       <div className="mt-20 flex flex-col justify-between gap-5 border-t border-[#b9b0a2] pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#777368] md:flex-row"><a href="#top" className="font-display text-xl tracking-[.08em] text-[#20221c]">OLIVIA.</a><span>Special Needs Education · Kenya</span><span>© {new Date().getFullYear()} Olivia. All rights reserved.</span></div>
     </div>
   </footer>
 }
 
 function App() {
-  return <><Nav/><main><Hero/><About/><Expertise/><Journey/><Community/></main><Contact/></>
+  return <><Nav/><main><Hero/><About/><Expertise/><Journey/><Projects/><Community/></main><Contact/></>
 }
 
 createRoot(document.getElementById('root')).render(<React.StrictMode><App/></React.StrictMode>)
