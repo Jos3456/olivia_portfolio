@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { ArrowDown, ArrowUpRight, Menu, X, Sparkles } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Menu, X, Linkedin, Mail, MessageCircle } from 'lucide-react'
 import './index.css'
 
 const classroom = 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85'
@@ -202,6 +202,17 @@ function Contact() {
             <span>Get in touch</span><span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#a87958] transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#a87958] group-hover:text-[#10120f]"><ArrowUpRight size={18}/></span>
           </a>
           <p className="mt-4 break-all text-xs text-[#aaa69a]">{contactEmail}</p>
+          <div className="mt-8 flex items-center gap-5" aria-label="Contact and professional profiles">
+            <a href="https://wa.me/254768912573" target="_blank" rel="noopener noreferrer" aria-label="Start a WhatsApp chat with Olivia" title="WhatsApp" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
+              <MessageCircle size={19} />
+            </a>
+            <a href="https://www.linkedin.com/in/olivia-chepkemoi-2673643a7" target="_blank" rel="noopener noreferrer" aria-label="Olivia on LinkedIn" title="LinkedIn" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
+              <Linkedin size={19} />
+            </a>
+            <a href={`mailto:${contactEmail}`} aria-label="Email Olivia" title="Email" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
+              <Mail size={19} />
+            </a>
+          </div>
         </div>
       </div>
       <div className="flex flex-col justify-between gap-5 border-t border-white/15 pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#827f75] md:flex-row">
