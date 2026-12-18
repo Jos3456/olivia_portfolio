@@ -122,7 +122,19 @@ function Journey() {
   ]
   return <section id="journey" className="section-pad bg-[#d9d1c4] text-[#20221c]">
     <div className="container-wide grid gap-14 md:grid-cols-[.8fr_1.2fr] md:gap-24">
-      <div><p className="eyebrow !text-[#8b684e]">03 — The path so far</p><h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">A journey<br/>of <em className="font-normal text-[#96765e]">learning.</em></h2><p className="mt-7 max-w-[320px] text-sm leading-7 text-[#68665d]">Each experience has helped shape my understanding of learners, classrooms and the possibilities of inclusive education.</p></div>
+      <div>
+        <p className="eyebrow !text-[#8b684e]">03 — The path so far</p>
+        <h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">A journey<br/>of <em className="font-normal text-[#96765e]">learning.</em></h2>
+        <p className="mt-7 max-w-[320px] text-sm leading-7 text-[#68665d]">Each experience has helped shape my understanding of learners, classrooms and the possibilities of inclusive education.</p>
+        <div className="mt-10 max-w-[440px] overflow-hidden bg-[#c8beaf]">
+          <img
+            src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1100&q=85"
+            alt="A learner engaged in a classroom activity"
+            loading="lazy"
+            className="aspect-[4/5] w-full object-cover object-center"
+          />
+        </div>
+      </div>
       <div className="relative border-l border-[#a99b89] pl-7 md:pl-10">
         {items.map(([year, role, place, detail], index) => <article key={`${year}-${role}`} className="journey-item relative pb-12 last:pb-0">
           <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#d9d1c4] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
