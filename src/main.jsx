@@ -91,10 +91,10 @@ function About() {
   </section>
 }
 const expertise = [
-  ['01', 'Inclusive education', 'Creating learning environments that recognise diversity and support meaningful participation.'],
-  ['02', 'Individualised support', 'Understanding learner needs and contributing to appropriate, responsive learning plans.'],
-  ['03', 'Positive behaviour support', 'Using constructive strategies that encourage confidence, engagement and development.'],
-  ['04', 'Learning interventions', 'Supporting literacy and learning through approaches responsive to individual strengths and needs.'],
+  ['01', 'Inclusive education', 'A commitment to creating learning environments where learners with diverse educational needs feel supported, valued and able to participate. Focused on adapting teaching approaches to recognise individual differences and make education more accessible.'],
+  ['02', 'Individualised support', 'Developing learner-centred support approaches that respond to individual strengths, learning difficulties and developmental needs. This includes setting learning objectives, adapting activities and using Individualised Education Plans (IEPs) to guide and monitor learner progress.'],
+  ['03', 'Positive behaviour support', 'Applying patience, empathy and observation to understand learner behaviour and encourage positive classroom experiences. Interested in supporting learners experiencing emotional and behavioural challenges through appropriate guidance, positive reinforcement and structured learning environments.'],
+  ['04', 'Learning interventions', 'Adapting instructional strategies and learning activities to address specific educational needs, particularly in literacy and numeracy. Emphasises identifying learning difficulties, providing targeted support and encouraging learner confidence, engagement and progress.'],
 ]
 function Expertise() {
   return <section id="expertise" className="section-pad bg-[#171a15]">
