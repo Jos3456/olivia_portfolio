@@ -120,34 +120,36 @@ function Journey() {
     ['2024', 'Teaching Experience', <a href="https://www.secondarykenyatta.ac.ke/" target="_blank" rel="noopener noreferrer">Kenyatta Secondary School, Thika →</a>, 'Gained practical teaching experience through lesson preparation, classroom instruction and learner engagement. Strengthened skills in classroom management, instructional delivery and adapting teaching approaches to support learners with different abilities and educational needs.'],
     ['2023', 'Professional Attachment', <a href="https://rean-junior-school.edu.ke/" target="_blank" rel="noopener noreferrer">Rean Junior School →</a>, 'Undertook a professional attachment that provided early exposure to the school environment and the practical responsibilities involved in supporting teaching and learning. Developed an initial understanding of classroom routines, educational practices and the role of an educator in learners development.'],
   ]
-  return <section id="journey" className="section-pad bg-[#d9d1c4] text-[#20221c]">
-    <div className="container-wide grid gap-14 md:grid-cols-[.8fr_1.2fr] md:gap-24">
-      <div>
+  return <section id="journey" className="bg-[#d9d1c4] text-[#20221c]">
+    <div className="container-wide grid gap-0 md:grid-cols-[.9fr_1.1fr]">
+      <div className="relative isolate flex min-h-[560px] flex-col justify-start overflow-hidden px-6 py-16 sm:px-10 md:min-h-full md:px-12 md:py-20">
+        <img
+          src={classroom}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          className="absolute inset-0 -z-20 h-full w-full scale-105 object-cover object-center blur-[3px]"
+        />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#d9d1c4]/80" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#d9d1c4]/65 via-[#d9d1c4]/45 to-[#d9d1c4]/75" />
         <p className="eyebrow !text-[#8b684e]">03 — The path so far</p>
         <h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">A journey<br/>of <em className="font-normal text-[#96765e]">learning.</em></h2>
-        <p className="mt-7 max-w-[320px] text-sm leading-7 text-[#68665d]">Each experience has helped shape my understanding of learners, classrooms and the possibilities of inclusive education.</p>
-        <div className="mt-10 max-w-[440px] overflow-hidden bg-[#c8beaf]">
-          <img
-            src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1100&q=85"
-            alt="A learner engaged in a classroom activity"
-            loading="lazy"
-            className="aspect-[4/5] w-full object-cover object-center"
-          />
-        </div>
+        <p className="mt-7 max-w-[360px] text-sm leading-7 text-[#56554d]">Each experience has helped shape my understanding of learners, classrooms and the possibilities of inclusive education.</p>
       </div>
-      <div className="relative border-l border-[#a99b89] pl-7 md:pl-10">
-        {items.map(([year, role, place, detail], index) => <article key={`${year}-${role}`} className="journey-item relative pb-12 last:pb-0">
-          <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#d9d1c4] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
-          <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1"><span className="text-xs tracking-[.16em] text-[#8b684e]">{year}</span><span className="text-[.58rem] uppercase tracking-[.16em] text-[#8d877b]">0{index + 1} / 03</span></div>
-          <h3 className="font-display mt-3 text-2xl md:text-3xl">{role}</h3>
-          <p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p>
-          <p className="mt-4 max-w-[450px] text-sm leading-7 text-[#68665d]">{detail}</p>
-        </article>)}
+      <div className="bg-[#eee9df] px-6 py-16 sm:px-10 md:px-12 md:py-20">
+        <div className="relative border-l border-[#a99b89] pl-7 md:pl-10">
+          {items.map(([year, role, place, detail], index) => <article key={`${year}-${role}`} className="journey-item relative pb-12 last:pb-0">
+            <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#eee9df] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
+            <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1"><span className="text-xs tracking-[.16em] text-[#8b684e]">{year}</span><span className="text-[.58rem] uppercase tracking-[.16em] text-[#8d877b]">0{index + 1} / 04</span></div>
+            <h3 className="font-display mt-3 text-2xl md:text-3xl">{role}</h3>
+            <p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p>
+            <p className="mt-4 max-w-[450px] text-sm leading-7 text-[#68665d]">{detail}</p>
+          </article>)}
+        </div>
       </div>
     </div>
   </section>
 }
-
 function Projects() {
   const projects = [
     ['01', 'Individualised Education Plan', 'An anonymised sample showing how learner strengths, needs and support strategies can be organised.'],
