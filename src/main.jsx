@@ -48,7 +48,7 @@ function Hero() {
           <img src="/images/portrait1.jpg" alt="Olivia, a Special Needs Education graduate" className="h-full w-full object-cover"/>
         </div>
         <div className="absolute -bottom-5 -left-2 max-w-[220px] border border-white/15 bg-[#1b1e18] p-5 shadow-2xl md:-left-12 md:bottom-8">
-          
+
           <p className="font-display text-xl leading-snug">“Education should make room for every kind of mind.”</p>
           <p className="mt-3 text-[.58rem] uppercase tracking-[.18em] text-[#a9a397]">Personal motto</p>
         </div>
@@ -65,20 +65,22 @@ function About() {
   return <section id="about" className="relative isolate min-h-[680px] overflow-hidden bg-[#10120f] text-[#eee9df]">
     <div
       aria-hidden="true"
-      className="absolute inset-0 -z-20 bg-cover bg-center md:bg-fixed"
+      className="absolute inset-0 -z-20 bg-cover bg-center bg-fixed"
       style={{ backgroundImage: `url("${classroom}")` }}
     />
-    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#10120f]/80" />
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#10120f]/20" />
     <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#10120f]/90 via-[#10120f]/65 to-[#10120f]/80" />
     <div className="container-wide grid min-h-[680px] items-center gap-12 px-5 py-24 md:grid-cols-[.8fr_1.2fr] md:gap-24 md:px-12 md:py-32">
       <div>
         <p className="eyebrow">01 — A little about me</p>
         <h2 className="font-display mt-6 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Learning is<br/><em className="font-normal text-[#c6a78c]">personal.</em></h2>
-        <div className="mt-10 h-px w-16 bg-[#b28a6c]" />
+        <div className="mt-10 h-px w-16 bg-[#a87958]" />
       </div>
       <div className="flex flex-col justify-center">
-        <p className="font-display text-2xl leading-relaxed text-[#f1ece3] md:text-[2rem]">I believe meaningful education begins when we recognise the individual behind every learning journey.</p>
-        <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#d0c9bd]">
+        <p className="font-display text-2xl leading-relaxed text-[#f1ece3] md:text-[2rem]">   <span className="bg-[#a87958] text-[#e8dfc9] px-2 py-1 box-decoration-clone">
+    I believe meaningful education begins when we recognise the individual behind every learning journey.
+  </span></p>
+        <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#ffffff]">
           <p>My academic background is in Special Needs Education, with a specialisation in Emotional and Behavioural Disorders. I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
           <p>Through teaching practice and school experience, I have developed an interest in individualised learning support, positive behaviour approaches, collaboration with families and the practical work of making education more accessible.</p>
           <p>This portfolio brings together the experiences, skills and ideas that continue to shape my journey in education.</p>
