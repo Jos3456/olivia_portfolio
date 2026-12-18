@@ -46,3 +46,11 @@ button { font: inherit; }
 
 @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+
+.journey-item { animation: rise .7s both; }
+.journey-item:nth-child(2) { animation-delay: .12s; }
+.journey-item:nth-child(3) { animation-delay: .24s; }
+@media (prefers-reduced-motion: reduce) {
+  .journey-item { animation: none; }
+}
