@@ -122,8 +122,14 @@ function Journey() {
   return <section id="journey" className="section-pad bg-[#d9d1c4] text-[#20221c]">
     <div className="container-wide grid gap-14 md:grid-cols-[.8fr_1.2fr] md:gap-24">
       <div><p className="eyebrow !text-[#8b684e]">03 — The path so far</p><h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">A journey<br/>of <em className="font-normal text-[#96765e]">learning.</em></h2><p className="mt-7 max-w-[320px] text-sm leading-7 text-[#68665d]">Each experience has helped shape my understanding of learners, classrooms and the possibilities of inclusive education.</p></div>
-      <div className="border-t border-[#9f9688]">
-        {items.map(([year, role, place, detail]) => <article key={`${year}-${role}`} className="grid grid-cols-[65px_1fr] gap-5 border-b border-[#9f9688] py-8 md:grid-cols-[90px_1fr] md:py-10"><span className="pt-1 text-xs tracking-[.14em] text-[#8b684e]">{year}</span><div><h3 className="font-display text-2xl md:text-3xl">{role}</h3><p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p><p className="mt-4 max-w-[450px] text-sm leading-7 text-[#68665d]">{detail}</p></div></article>)}
+      <div className="relative border-l border-[#a99b89] pl-7 md:pl-10">
+        {items.map(([year, role, place, detail], index) => <article key={`${year}-${role}`} className="journey-item relative pb-12 last:pb-0">
+          <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#d9d1c4] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
+          <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1"><span className="text-xs tracking-[.16em] text-[#8b684e]">{year}</span><span className="text-[.58rem] uppercase tracking-[.16em] text-[#8d877b]">0{index + 1} / 03</span></div>
+          <h3 className="font-display mt-3 text-2xl md:text-3xl">{role}</h3>
+          <p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p>
+          <p className="mt-4 max-w-[450px] text-sm leading-7 text-[#68665d]">{detail}</p>
+        </article>)}
       </div>
     </div>
   </section>
@@ -155,25 +161,54 @@ function Projects() {
 }
 
 function Community() {
-  return <section className="section-pad bg-[#10120f]">
-    <div className="container-wide grid items-center gap-12 md:grid-cols-2">
-      <div><p className="eyebrow">05 — Beyond the classroom</p><h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-6xl">Learning through <em className="font-normal text-[#b28a6c]">community.</em></h2><p className="mt-7 max-w-[480px] text-sm leading-8 text-[#aaa69a]">I value opportunities to contribute, learn from others and take part in initiatives that support young people and their communities.</p></div>
-      <div className="border border-white/15 bg-[#191c16] p-8 md:p-12"><p className="text-[.62rem] uppercase tracking-[.2em] text-[#b28a6c]">Youth volunteering</p><h3 className="font-display mt-5 text-4xl">Elysium+</h3><p className="mt-4 text-sm leading-7 text-[#aaa69a]">Youth volunteer</p><p className="mt-6 border-t border-white/15 pt-6 text-sm leading-7 text-[#aaa69a]">An opportunity to engage beyond academic settings, contribute to community activities and continue growing through service.</p></div>
+  return <section id="community" className="relative isolate min-h-[620px] overflow-hidden bg-[#10120f] text-[#eee9df]">
+    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2200&q=90" alt="A group of young people spending time together outdoors" className="absolute inset-0 -z-20 h-full w-full object-cover object-center"/>
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#10120f]/90 via-[#10120f]/55 to-[#10120f]/20"/>
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#10120f]/15"/>
+    <div className="container-wide flex min-h-[620px] items-end px-5 py-20 md:items-center md:px-12 md:py-28">
+      <div className="max-w-[650px]">
+        <p className="eyebrow">05 — Beyond the classroom</p>
+        <h2 className="font-display mt-6 text-5xl leading-[1.05] tracking-[-.04em] md:text-7xl">Learning through<br/><em className="font-normal text-[#d0ad8c]">community.</em></h2>
+        <div className="mt-8 h-px w-16 bg-[#c6a78c]"/>
+        <div className="mt-8 max-w-[480px] border-l border-[#c6a78c]/70 pl-5">
+          <p className="text-[.62rem] uppercase tracking-[.2em] text-[#d0ad8c]">Youth volunteering</p>
+          <h3 className="font-display mt-3 text-3xl">Elysium+</h3>
+          <p className="mt-2 text-xs uppercase tracking-[.12em] text-[#e0d8ca]">Youth volunteer</p>
+          <p className="mt-5 text-sm leading-7 text-[#eee9df]">An opportunity to engage beyond academic settings, contribute to community activities and continue growing through service.</p>
+        </div>
+      </div>
+      <span className="absolute bottom-7 right-6 hidden text-[.58rem] uppercase tracking-[.2em] text-white/70 md:block">COMMUNITY / 01</span>
     </div>
   </section>
 }
 
 function Contact() {
-  // Add Olivia's verified professional email here when she provides it.
+  // Confirm this address with Olivia before publishing.
   const contactEmail = 'chepkemoiolivia67@gmail.com'
-  return <footer id="contact" className="bg-[#eee9df] px-5 pt-20 pb-8 text-[#20221c] md:px-12 md:pt-28 md:pb-10">
+  return <footer id="contact" className="relative isolate overflow-hidden bg-[#10120f] px-5 pb-8 pt-20 text-[#eee9df] md:px-12 md:pt-28">
+    <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-16 -z-10 select-none font-display text-[28vw] leading-none tracking-[-.08em] text-white/[.025]">O.</div>
     <div className="container-wide">
-      <p className="eyebrow !text-[#8b684e]">The future starts here</p>
-      <div className="mt-6 flex flex-col justify-between gap-10 md:flex-row md:items-end"><h2 className="font-display max-w-[750px] text-6xl leading-[.98] tracking-[-.05em] md:text-8xl">Let's make room<br/>for <em className="font-normal text-[#96765e]">possibility.</em></h2>{contactEmail ? <a href={`mailto:${contactEmail}`} className="group inline-flex w-fit items-center gap-4 border-b border-[#8d6c52] pb-3 text-[.68rem] font-semibold uppercase tracking-[.16em]">Get in touch <ArrowUpRight size={16} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a> : <p className="max-w-[230px] border-b border-[#b9b0a2] pb-3 text-[.68rem] uppercase leading-6 tracking-[.12em] text-[#777368]">Professional contact details coming soon</p>}</div>
-      <div className="mt-20 flex flex-col justify-between gap-5 border-t border-[#b9b0a2] pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#777368] md:flex-row"><a href="#top" className="font-display text-xl tracking-[.08em] text-[#20221c]">OLIVIA.</a><span>Special Needs Education · Kenya</span><span>© {new Date().getFullYear()}   Powered by{" "}
-  <a href="https://joseph-workbench.netlify.app/#top" target="_blank" rel="noopener noreferrer" className='text-xl'>
-    <strong>JW.</strong>
-  </a></span></div>
+      <div className="flex items-center justify-between border-b border-white/15 pb-6 text-[.6rem] uppercase tracking-[.2em] text-[#aaa69a]">
+        <span>06 — Start a conversation</span><span>Open to meaningful connections</span>
+      </div>
+      <div className="grid gap-14 py-16 md:grid-cols-[1.3fr_.7fr] md:items-end md:py-24">
+        <div>
+          <p className="eyebrow">The future starts here</p>
+          <h2 className="font-display mt-7 text-[clamp(4rem,10vw,9.5rem)] leading-[.82] tracking-[-.07em]">Let's<br/><em className="font-normal text-[#c6a78c]">connect.</em></h2>
+        </div>
+        <div className="max-w-[360px] md:justify-self-end">
+          <p className="text-sm leading-7 text-[#aaa69a]">Interested in inclusive education, collaboration or simply sharing ideas? I would be glad to hear from you.</p>
+          <a href={`mailto:${contactEmail}`} className="group mt-9 inline-flex w-full items-center justify-between border-y border-[#a87958] py-5 text-[.68rem] font-semibold uppercase tracking-[.16em] transition hover:text-[#c6a78c]">
+            <span>Get in touch</span><span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#a87958] transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#a87958] group-hover:text-[#10120f]"><ArrowUpRight size={18}/></span>
+          </a>
+          <p className="mt-4 break-all text-xs text-[#aaa69a]">{contactEmail}</p>
+        </div>
+      </div>
+      <div className="flex flex-col justify-between gap-5 border-t border-white/15 pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#827f75] md:flex-row">
+        <a href="#top" className="font-display text-xl tracking-[.08em] text-[#eee9df]">OLIVIA.</a>
+        <span>Special Needs Education · Kenya</span>
+        <span>© {new Date().getFullYear()} · Powered by <a href="https://joseph-workbench.netlify.app/#top" target="_blank" rel="noopener noreferrer" className="text-[#c6a78c]"><strong>JW.</strong></a></span>
+      </div>
     </div>
   </footer>
 }
