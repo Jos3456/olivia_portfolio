@@ -36,7 +36,7 @@ function Hero() {
       <div className="relative z-10 max-w-[700px]">
         <div className="eyebrow reveal mb-8 flex items-center gap-3"><span className="h-px w-9 bg-[#a87958]"/> Education · Inclusion · Impact <span className="h-px w-9 bg-[#a87958]"/></div>
         <h1 className="font-display reveal delay-1 text-[clamp(4rem,8.6vw,8.3rem)] leading-[.94] tracking-[-.055em]">Every learner<br/>deserves to <em className="font-normal text-[#b28a6c]">belong.</em></h1>
-        <p className="reveal delay-2 mt-8 max-w-[430px] text-sm leading-7 text-[#b6b2a8] md:text-base">I’m Olivia — a Special Needs Education graduate with a passion for inclusive learning, learner development and creating environments where every individual can thrive.</p>
+        <p className="reveal delay-2 mt-8 max-w-[430px] text-sm leading-7 text-[#b6b2a8] md:text-base">I’m Olivia — a Special Needs Education graduate with a passion for <span className='font-bold'>inclusive learning</span>, <span className='font-bold'>learner development</span> and <span className='font-bold'>creating environments</span> where every individual can thrive.</p>
         <div className="reveal delay-2 mt-10 flex flex-wrap items-center gap-6">
           <a href="#about" className="group inline-flex items-center gap-4 rounded-full bg-[#c86f4c] px-6 py-4 text-[.68rem] font-semibold uppercase tracking-[.14em] text-[#171914] transition hover:bg-[#c6b5a1]">Discover my story <ArrowUpRight size={15} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a>
           <a href="#journey" className="text-[.68rem] uppercase tracking-[.15em] text-[#c4beb3] hover:underline hover:text-white">View my journey</a>
@@ -56,7 +56,7 @@ function Hero() {
       </div>
     </div>
     <div className="container-wide absolute bottom-7 left-1/2 flex -translate-x-1/2 items-center justify-between px-1 text-[.58rem] uppercase tracking-[.2em] text-[#827f75] font-bold">
-      <span>Based in Kenya</span><a href="#about" className="flex items-center gap-2 hover:text-white">Scroll to explore <ArrowDown size={13}/></a><span>01 / 04</span>
+      <span className='ml-1'>Based in Kenya</span><a href="#about" className="flex items-center gap-1 hover:text-white">Scroll to explore <ArrowDown size={13}/></a><span></span>
     </div>
   </section>
 }
