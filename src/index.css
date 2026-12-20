@@ -3,26 +3,26 @@
 
 :root {
   font-family: 'DM Sans', sans-serif;
-  color: #eee9df;
-  background: #10120f;
+  color: #282a24;
+  background: #f7f5ef;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   scroll-behavior: smooth;
-  --ink: #10120f;
-  --paper: #eee9df;
-  --muted: #aaa69a;
+  --ink: #f7f5ef;
+  --paper: #282a24;
+  --muted: #737468;
   --olive: #777766;
-  --clay: #a87958;
-  --line: rgba(238, 233, 223, .16);
+  --clay: #987457;
+  --line: rgba(40, 42, 36, .14);
 }
 
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 320px; }
-::selection { background: #a87958; color: #10120f; }
+::selection { background: #d8c6b2; color: #282a24; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; }
 .font-display { font-family: 'Playfair Display', Georgia, serif; }
-.eyebrow { color: #b9ad9b; font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; }
+.eyebrow { color: #8b684e; font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; }
 .section-pad { padding: clamp(5rem, 10vw, 9rem) clamp(1.25rem, 7vw, 7.5rem); }
 .container-wide { width: min(100%, 1440px); margin-inline: auto; }
 .arch-frame { overflow: hidden; border-radius: 999px 999px 1.5rem 1.5rem; }
