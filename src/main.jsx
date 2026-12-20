@@ -81,7 +81,7 @@ function About() {
     I believe meaningful education begins when we recognise the individual behind every learning journey.
   </span></p>
         <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#ffffff]">
-          <p>I hold a Bachelor of Education in Special Needs Education from Mount Kenya University, graduating with Second Class Honours (Upper Division). My academic specialisation is Emotional and Behavioural Disorders, and I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
+          <p>I hold a Bachelor of Education in Special Needs Education from Mount Kenya University, graduating with Second Class Honours (Upper Division). I intend to specialise further in Emotional and Behavioural Disorders, and I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
           <p>Through teaching practice and school experience, I have developed an interest in individualised learning support, positive behaviour approaches, collaboration with families and the practical work of making education more accessible.</p>
           <p>This portfolio brings together the experiences, skills and ideas that continue to shape my journey in education.</p>
         </div>
@@ -119,7 +119,7 @@ function Journey() {
     ['May – Aug 2025', 'Inclusive Teaching Assistant', <a href="https://sites.google.com/view/st-georges-comprehensive/?pli=1&authuser=0/" target="_blank" rel="noopener noreferrer">St. George’s Junior School →</a>, 'Supported inclusive classroom practice through assistive devices and technology, learner assessments, differentiated and visual or auditory teaching approaches, and targeted literacy activities for learners with learning disabilities. Also contributed to classroom discussions and progress reporting.'],
     ['May – Aug 2024', 'Teaching Experience', <a href="https://www.secondarykenyatta.ac.ke/" target="_blank" rel="noopener noreferrer">Kenyatta Secondary School →</a>, 'Used engaging instructional strategies and consistent behaviour-support approaches. Monitored and documented learner behaviour, communicated with parents, teachers and support staff, and collaborated with multidisciplinary teams to review progress and adjust interventions.'],
     ['Apr 2023 – Apr 2024', 'Educational Volunteer Teacher', 'Rean Academy · Kericho', 'Taught English to upper-primary learners, assisted with lesson planning and classroom management, monitored learner progress, and used positive reinforcement and classroom activities to support pupils’ development. Also mentored new volunteers and modelled teaching strategies.'],
-    ['Sep 2022 – Dec 2025', 'Bachelor of Education in Special Needs Education', 'Mount Kenya University · Thika', 'Completed undergraduate studies in Special Needs Education, including special and inclusive education, educational assessment and early intervention, IEP development, child development, curriculum adaptation, assistive technology, guidance, counselling and behaviour management.'],
+    ['Sep 2022 – Dec 2025', 'Bachelor of Education in Special Needs Education · Second Class Honours (Upper Division)', 'Mount Kenya University · Thika', 'Completed undergraduate studies in Special Needs Education, including special and inclusive education, educational assessment and early intervention, IEP development, child development, curriculum adaptation, assistive technology, guidance, counselling and behaviour management. Intends to specialise further in Emotional and Behavioural Disorders.'],
   ]
   return <section id="journey" className="bg-[#d9d1c4] text-[#20221c]">
     <div className="container-wide grid gap-0 md:grid-cols-[.9fr_1.1fr]">
@@ -258,7 +258,7 @@ function Contact() {
             <span>Get in touch</span><span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#a87958] transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#a87958] group-hover:text-[#10120f]"><ArrowUpRight size={18}/></span>
           </a>
           <p className="mt-4 break-all text-xs text-[#aaa69a]">{contactEmail}</p>
-          <a href="/docs/olivia_chepkemoi.pdf" download className="mt-5 inline-flex items-center gap-3 text-[.65rem] font-semibold uppercase tracking-[.16em] text-[#c6a78c] transition hover:text-white">Download CV <ArrowUpRight size={14}/></a>
+          <p className="mt-5 text-xs leading-6 text-[#aaa69a]">A downloadable CV will be available here soon.</p>
           <div className="mt-8 flex items-center gap-5" aria-label="Contact and professional profiles">
             <a href="https://wa.me/254768912573" target="_blank" rel="noopener noreferrer" aria-label="Start a WhatsApp chat with Olivia" title="WhatsApp" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
               <MessageCircle size={19} />
