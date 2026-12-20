@@ -81,7 +81,7 @@ function About() {
     I believe meaningful education begins when we recognise the individual behind every learning journey.
   </span></p>
         <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#ffffff]">
-          <p>My academic background is in Special Needs Education. I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
+          <p>I hold a Bachelor of Education in Special Needs Education from Mount Kenya University, graduating with Second Class Honours (Upper Division). My academic specialisation is Emotional and Behavioural Disorders, and I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
           <p>Through teaching practice and school experience, I have developed an interest in individualised learning support, positive behaviour approaches, collaboration with families and the practical work of making education more accessible.</p>
           <p>This portfolio brings together the experiences, skills and ideas that continue to shape my journey in education.</p>
         </div>
@@ -218,7 +218,7 @@ function Projects() {
 }
 function Community() {
   return <section id="community" className="relative isolate min-h-[620px] overflow-hidden bg-[#10120f] text-[#eee9df]">
-    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2200&q=90" alt="A group of young people spending time together outdoors" className="absolute inset-0 -z-20 h-full w-full object-cover object-center"/>
+    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2200&q=90" alt="Illustrative photograph representing community and youth engagement" className="absolute inset-0 -z-20 h-full w-full object-cover object-center"/>
     <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#10120f]/90 via-[#10120f]/55 to-[#10120f]/20"/>
     <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#10120f]/15"/>
     <div className="container-wide flex min-h-[620px] items-end px-5 py-20 md:items-center md:px-12 md:py-28">
@@ -227,7 +227,7 @@ function Community() {
         <h2 className="font-display mt-6 text-5xl leading-[1.05] tracking-[-.04em] md:text-7xl">Learning through<br/><em className="font-normal text-[#d0ad8c]">community.</em></h2>
         <div className="mt-8 h-px w-16 bg-[#c6a78c]"/>
         <div className="mt-8 max-w-[480px] border-l border-[#c6a78c]/70 pl-5">
-          <p className="text-[.62rem] uppercase tracking-[.2em] text-[#d0ad8c]">Youth volunteering</p>
+          <p className="text-[.62rem] uppercase tracking-[.2em] text-[#d0ad8c]">Youth volunteering · Illustrative image</p>
           <h3 className="font-display mt-3 text-3xl">Elysium+</h3>
           <p className="mt-2 text-xs uppercase tracking-[.12em] text-[#e0d8ca]">Youth volunteer</p>
           <p className="mt-5 text-sm leading-7 text-[#eee9df]">An opportunity to engage beyond academic settings, contribute to community activities and continue growing through service.</p>
