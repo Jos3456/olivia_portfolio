@@ -16,7 +16,7 @@ function Nav() {
       <div className="hidden items-center gap-9 md:flex">
         {links.map(([label, href]) => <a key={label} href={href} className="text-[.68rem] uppercase tracking-[.18em] text-[#696b60] transition hover:text-[#282a24]">{label}</a>)}
       </div>
-      <a href="#contact" className="hidden items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] transition hover:bg-[#a87958] hover:text-white md:flex">Let's connect <ArrowUpRight size={13}/></a>
+      <a href="#contact" className="hidden items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] text-white transition hover:bg-[#a87958] hover:text-white md:flex">Let's connect <ArrowUpRight size={13}/></a>
       <button type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(open => !open)} className="rounded-full border border-[#d6d2c7] p-3 text-[#282a24] transition hover:bg-[#e8e5dc] md:hidden">
         {menuOpen ? <X size={20}/> : <Menu size={20}/>}
       </button>
@@ -38,7 +38,7 @@ function Hero() {
         <h1 className="font-display reveal delay-1 text-[clamp(4rem,8.6vw,8.3rem)] leading-[.94] tracking-[-.055em]">Every learner<br/>deserves to <em className="font-normal text-[#987457]">belong.</em></h1>
         <p className="reveal delay-2 mt-8 max-w-[430px] text-sm leading-7 text-[#696b60] md:text-base">I’m Olivia — a Special Needs Education graduate with a passion for <span className='font-bold'>inclusive learning</span>, <span className='font-bold'>learner development</span> and <span className='font-bold'>creating environments</span> where every individual can thrive.</p>
         <div className="reveal delay-2 mt-10 flex flex-wrap items-center gap-6">
-          <a href="#about" className="group inline-flex items-center gap-4 rounded-full bg-[#c86f4c] px-6 py-4 text-[.68rem] font-semibold uppercase tracking-[.14em] text-white transition hover:bg-[#c6b5a1]">Discover my story <ArrowUpRight size={15} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a>
+          <a href="#about" className="group inline-flex items-center gap-4 rounded-full bg-[#c86f4c] px-6 py-4 text-[.68rem] font-semibold uppercase tracking-[.14em] text-white transition hover:bg-[#a87958] hover:text-white">Discover my story <ArrowUpRight size={15} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a>
           <a href="#journey" className="text-[.68rem] uppercase tracking-[.15em] text-[#696b60] hover:underline hover:text-[#282a24]">View my journey</a>
         </div>
       </div>
