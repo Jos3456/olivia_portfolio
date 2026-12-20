@@ -258,6 +258,7 @@ function Contact() {
             <span>Get in touch</span><span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#a87958] transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#a87958] group-hover:text-[#10120f]"><ArrowUpRight size={18}/></span>
           </a>
           <p className="mt-4 break-all text-xs text-[#aaa69a]">{contactEmail}</p>
+          <a href="/docs/olivia_chepkemoi.pdf" download className="mt-5 inline-flex items-center gap-3 text-[.65rem] font-semibold uppercase tracking-[.16em] text-[#c6a78c] transition hover:text-white">Download CV <ArrowUpRight size={14}/></a>
           <div className="mt-8 flex items-center gap-5" aria-label="Contact and professional profiles">
             <a href="https://wa.me/254768912573" target="_blank" rel="noopener noreferrer" aria-label="Start a WhatsApp chat with Olivia" title="WhatsApp" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
               <MessageCircle size={19} />
