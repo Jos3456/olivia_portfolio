@@ -164,7 +164,7 @@ function Projects() {
       number: '02',
       label: 'Individual support planning',
       title: 'Turning learner needs into support plans',
-      description: 'During teaching practice, developed an Individualised Education Plan (IEP) for a learner requiring specialised educational assistance, translating identified needs into a more focused approach to support.',
+      description: 'An Individualised Education Plan (IEP) is a structured plan outlining a learner’s specific educational needs, learning goals and the support required to help them progress. During her teaching practice, she developed an IEP for a learner requiring specialised educational assistance.',
       detail: 'TEACHING PRACTICE · 2025',
       icon: <ClipboardList size={21} strokeWidth={1.5}/>,
     },
