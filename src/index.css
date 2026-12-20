@@ -54,3 +54,15 @@ button { font: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .journey-item { animation: none; }
 }
+
+
+.section-divider {
+  border-top: 1px solid rgba(40, 42, 36, .12);
+}
+
+.brand-mark {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: .13em;
+  line-height: 1;
+}
