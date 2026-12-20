@@ -227,10 +227,10 @@ function Community() {
         <h2 className="font-display mt-6 text-5xl leading-[1.05] tracking-[-.04em] md:text-7xl">Learning through<br/><em className="font-normal text-[#d0ad8c]">community.</em></h2>
         <div className="mt-8 h-px w-16 bg-[#c6a78c]"/>
         <div className="mt-8 max-w-[480px] border-l border-[#c6a78c]/70 pl-5">
-          <p className="text-[.62rem] uppercase tracking-[.2em] text-[#d0ad8c]">Youth volunteering · Illustrative image</p>
+          <p className="text-[.62rem] uppercase tracking-[.2em] text-[#d0ad8c]">Future aspiration · Illustrative image</p>
           <h3 className="font-display mt-3 text-3xl">Elysium+</h3>
-          <p className="mt-2 text-xs uppercase tracking-[.12em] text-[#e0d8ca]">Youth volunteer</p>
-          <p className="mt-5 text-sm leading-7 text-[#eee9df]">An opportunity to engage beyond academic settings, contribute to community activities and continue growing through service.</p>
+          <p className="mt-2 text-xs uppercase tracking-[.12em] text-[#e0d8ca]">A community initiative in development</p>
+          <p className="mt-5 text-sm leading-7 text-[#eee9df]">Elysium+ represents an aspiration to engage beyond academic settings, contribute to community activities and create opportunities for young people to grow through service.</p>
         </div>
       </div>
       <span className="absolute bottom-7 right-6 hidden text-[.58rem] uppercase tracking-[.2em] text-white/70 md:block">COMMUNITY / 01</span>
@@ -258,7 +258,7 @@ function Contact() {
             <span>Get in touch</span><span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#a87958] transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#a87958] group-hover:text-[#10120f]"><ArrowUpRight size={18}/></span>
           </a>
           <p className="mt-4 break-all text-xs text-[#aaa69a]">{contactEmail}</p>
-          <p className="mt-5 text-xs leading-6 text-[#aaa69a]">A downloadable CV will be available here soon.</p>
+          <a href="/docs/olivia_chepkemoi.pdf" download="Olivia-Chepkemoi-CV.pdf" className="mt-5 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[.14em] text-[#c6a78c] transition hover:text-white">Download my CV <ArrowDown size={14}/></a>
           <div className="mt-8 flex items-center gap-5" aria-label="Contact and professional profiles">
             <a href="https://wa.me/254768912573" target="_blank" rel="noopener noreferrer" aria-label="Start a WhatsApp chat with Olivia" title="WhatsApp" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
               <MessageCircle size={19} />
