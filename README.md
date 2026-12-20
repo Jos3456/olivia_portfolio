@@ -1,6 +1,6 @@
 # Olivia — Professional Portfolio
 
-A responsive, editorial-style portfolio for **Olivia Sigei Chepkemoi**, an educator with a **Bachelor of Education in Special Needs Education**, awarded **Second Class Honours (Upper Division)** by Mount Kenya University. Her area of specialisation is **Emotional and Behavioural Disorders**.
+A responsive, editorial-style portfolio for **Olivia**, an educator with a **Bachelor of Education in Special Needs Education**, awarded **Second Class Honours (Upper Division)** by Mount Kenya University. She intends to specialise further in **Emotional and Behavioural Disorders**.
 
 Built with React, Vite and Tailwind CSS v4.
 
@@ -15,14 +15,14 @@ Built with React, Vite and Tailwind CSS v4.
 
 ## Education and experience
 
-The timeline is based on the CV supplied for this portfolio, with the degree classification and specialisation confirmed separately:
+The timeline is based on the CV supplied for this portfolio. The degree classification was confirmed separately; Emotional and Behavioural Disorders is Olivia’s intended area of further specialisation:
 
 - **Examination Scribe**, Brookhouse International School, Runda — 24 April to 12 June 2026.
 - **Homeschool Tutor**, private clients, Kitengela / Athi River / Mlolongo — 13 January to 31 March 2026.
 - **Inclusive Teaching Assistant**, St. George’s Junior School, Ruiru — May to August 2025.
 - **Teaching Experience**, Kenyatta Secondary School — May to August 2024.
 - **Educational Volunteer Teacher**, Rean Academy, Kericho — April 2023 to April 2024.
-- **Bachelor of Education in Special Needs Education**, Mount Kenya University, Thika — September 2022 to December 2025; Second Class Honours (Upper Division). Specialisation: Emotional and Behavioural Disorders.
+- **Bachelor of Education in Special Needs Education**, Mount Kenya University, Thika — September 2022 to December 2025; Second Class Honours (Upper Division). Intended further specialisation: Emotional and Behavioural Disorders.
 
 Descriptions summarise the responsibilities listed in the CV. Learner names and identifying student information are not published.
 
@@ -60,7 +60,6 @@ npm run preview
 ```
 public/
   docs/
-    olivia_chepkemoi.pdf  # Add the privacy-edited public CV here before deployment
   images/
     portrait1.jpg
 src/
@@ -71,7 +70,7 @@ index.html
 
 ## Privacy and publishing notes
 
-- The downloadable CV link expects `public/docs/olivia_chepkemoi.pdf`. The original public copy has been removed because it contained Olivia's residential address. Add the privacy-edited PDF at this path before deploying.
+- The original CV is not included in the public repository because it contains Olivia’s residential address. The portfolio temporarily displays a note in place of the CV download. A separate, privacy-edited PDF can be added at `public/docs/olivia_chepkemoi.pdf` once Olivia approves the redacted version.
 - Confirm Olivia approves publishing her CV and its personal contact details.
 - Replace the illustrative Elysium+ photograph with an approved authentic image when available. Do not imply that the current stock photograph depicts Olivia or her volunteering activities.
 - Obtain permission before publishing photographs of other people, especially children.
