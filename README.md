@@ -10,8 +10,8 @@ Built with React, Vite and Tailwind CSS v4.
 - **Expertise** — inclusive education, individualised support, positive behaviour support and learning interventions.
 - **Journey** — education and practical experience in reverse chronological order.
 - **Practice in action** — examples of instructional adaptation, individual support planning and classroom practice.
-- **Community** — youth volunteering with Elysium+. The current background photograph is illustrative, not a documentary photograph of Olivia's volunteering.
-- **Contact** — email, WhatsApp and LinkedIn links.
+- **Community** — an aspiration to develop youth-volunteering and community engagement through Elysium+. The current background photograph is illustrative, not a documentary photograph of Olivia or an existing Elysium+ activity.
+- **Contact** — email, WhatsApp, LinkedIn and a downloadable CV.
 
 ## Education and experience
 
@@ -70,9 +70,9 @@ index.html
 
 ## Privacy and publishing notes
 
-- The original CV is not included in the public repository because it contains Olivia’s residential address. The portfolio temporarily displays a note in place of the CV download. A separate, privacy-edited PDF can be added at `public/docs/olivia_chepkemoi.pdf` once Olivia approves the redacted version.
+- The public CV is served from `public/docs/olivia_chepkemoi.pdf`. Before launch, confirm that this public copy has Olivia’s approval and contains no residential address or other information she does not want published.
 - Confirm Olivia approves publishing her CV and its personal contact details.
-- Replace the illustrative Elysium+ photograph with an approved authentic image when available. Do not imply that the current stock photograph depicts Olivia or her volunteering activities.
+- Keep the Elysium+ photograph clearly labelled as illustrative until authentic project photographs exist. Do not imply that Elysium+ has already begun activities.
 - Obtain permission before publishing photographs of other people, especially children.
 - Keep learner identities and confidential school or examination information private.
 
