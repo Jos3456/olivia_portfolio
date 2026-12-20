@@ -81,7 +81,7 @@ function About() {
     I believe meaningful education begins when we recognise the individual behind every learning journey.
   </span></p>
         <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#ffffff]">
-          <p>My academic background is in Special Needs Education, with a specialisation in Emotional and Behavioural Disorders. I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
+          <p>My academic background is in Special Needs Education. I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
           <p>Through teaching practice and school experience, I have developed an interest in individualised learning support, positive behaviour approaches, collaboration with families and the practical work of making education more accessible.</p>
           <p>This portfolio brings together the experiences, skills and ideas that continue to shape my journey in education.</p>
         </div>
@@ -113,12 +113,12 @@ function Expertise() {
 }
 
 function Journey() {
-  // Draft experience details: confirm titles, institutions and exact dates with Olivia before publishing.
   const items = [
-    ['2026 - Ongoing', 'Private Tutor | Homeschool Education', 'Kitengela, Athi River, Mlolongo, Syokimau, Nairobi, Kericho','Provides individualised teaching support to homeschooled learners, adapting lessons and instructional approaches to their learning needs, abilities and pace. Supports their academic development through personalised instruction, learner engagement and continuous guidance.'],
-    ['2025', 'Teaching Practice', <a href="https://sites.google.com/view/st-georges-comprehensive/?pli=1&authuser=0/" target="_blank" rel="noopener noreferrer">St. George’s Junior School →</a>, 'Applied special needs education principles in a practical classroom setting, developing lesson plans and adapting instructional approaches to accommodate diverse learning needs. Gained experience in classroom management, learner assessment and engagement, including developing an Individualised Education Plan (IEP) to support a learner requiring specialised educational assistance.'],
-    ['2024', 'Teaching Experience', <a href="https://www.secondarykenyatta.ac.ke/" target="_blank" rel="noopener noreferrer">Kenyatta Secondary School, Thika →</a>, 'Gained practical teaching experience through lesson preparation, classroom instruction and learner engagement. Strengthened skills in classroom management, instructional delivery and adapting teaching approaches to support learners with different abilities and educational needs.'],
-    ['2023', 'Professional Attachment', <a href="https://rean-junior-school.edu.ke/" target="_blank" rel="noopener noreferrer">Rean Junior School →</a>, 'Undertook a professional attachment that provided early exposure to the school environment and the practical responsibilities involved in supporting teaching and learning. Developed an initial understanding of classroom routines, educational practices and the role of an educator in learners development.'],
+    ['Apr – Jun 2026', 'Examination Support', <a href="https://www.brookhouse.ac.ke/runda-school-nairobi" target="_blank" rel="noopener noreferrer">Brookhouse International School →</a>, 'Supported examination processes by recording learners’ responses accurately, maintaining confidentiality and working with teachers and examination staff to support clear documentation and smooth assessment procedures.'],
+    ['Jan – Mar 2026', 'Homeschool Tutor | Private Clients', 'Kitengela, Athi River and Mlolongo', 'Provided one-to-one tutoring for a Year 2 learner following the British Curriculum. Adapted teaching methods and activities to individual learning needs, supported literacy, numeracy and homework, and encouraged confidence and engagement.'],
+    ['May – Aug 2025', 'Inclusive Teaching Assistant', <a href="https://sites.google.com/view/st-georges-comprehensive/?pli=1&authuser=0/" target="_blank" rel="noopener noreferrer">St. George’s Junior School →</a>, 'Supported inclusive classroom practice through assistive devices and technology, learner assessments, differentiated and visual or auditory teaching approaches, and targeted literacy activities for learners with learning disabilities. Also contributed to classroom discussions and progress reporting.'],
+    ['May – Aug 2024', 'Teaching Experience', <a href="https://www.secondarykenyatta.ac.ke/" target="_blank" rel="noopener noreferrer">Kenyatta Secondary School →</a>, 'Used engaging instructional strategies and consistent behaviour-support approaches. Monitored and documented learner behaviour, communicated with parents, teachers and support staff, and collaborated with multidisciplinary teams to review progress and adjust interventions.'],
+    ['Apr 2023 – Apr 2024', 'Educational Volunteer Teacher', 'Rean Academy · Kericho', 'Taught English to upper-primary learners, assisted with lesson planning and classroom management, monitored learner progress, and used positive reinforcement and classroom activities to support pupils’ development. Also mentored new volunteers and modelled teaching strategies.'],
   ]
   return <section id="journey" className="bg-[#d9d1c4] text-[#20221c]">
     <div className="container-wide grid gap-0 md:grid-cols-[.9fr_1.1fr]">
@@ -140,7 +140,7 @@ function Journey() {
         <div className="relative border-l border-[#a99b89] pl-7 md:pl-10">
           {items.map(([year, role, place, detail], index) => <article key={`${year}-${role}`} className="journey-item relative pb-12 last:pb-0">
             <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#eee9df] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
-            <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1"><span className="text-xs tracking-[.16em] text-[#8b684e]">{year}</span><span className="text-[.58rem] uppercase tracking-[.16em] text-[#8d877b]">0{index + 1} / 04</span></div>
+            <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1"><span className="text-xs tracking-[.16em] text-[#8b684e]">{year}</span><span className="text-[.58rem] uppercase tracking-[.16em] text-[#8d877b]">0{index + 1} / 05</span></div>
             <h3 className="font-display mt-3 text-2xl md:text-3xl">{role}</h3>
             <p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p>
             <p className="mt-4 max-w-[450px] text-sm leading-7 text-[#68665d]">{detail}</p>
