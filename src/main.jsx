@@ -11,19 +11,19 @@ function Nav() {
   const closeMenu = () => setMenuOpen(false)
 
   return <header className="absolute inset-x-0 top-0 z-20 px-5 md:px-12">
-    <nav aria-label="Main navigation" className="container-wide flex h-24 items-center justify-between border-b border-white/15">
+    <nav aria-label="Main navigation" className="container-wide flex h-24 items-center justify-between border-b border-[#d6d2c7]">
       <a href="#top" onClick={closeMenu} className="brand-script text-6xl text-[#AEA295] transition-colors hover:text-[#F2EBDD]">Olivia<span className="text-[#a87958]">.</span><br/></a>
       <div className="hidden items-center gap-9 md:flex">
-        {links.map(([label, href]) => <a key={label} href={href} className="text-[.68rem] uppercase tracking-[.18em] text-[#c6c0b5] transition hover:text-white">{label}</a>)}
+        {links.map(([label, href]) => <a key={label} href={href} className="text-[.68rem] uppercase tracking-[.18em] text-[#c6c0b5] transition hover:text-[#282a24]">{label}</a>)}
       </div>
-      <a href="#contact" className="hidden items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] transition hover:bg-[#c6b5a1] hover:text-[#c86f4c] md:flex">Let's connect <ArrowUpRight size={13}/></a>
-      <button type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(open => !open)} className="rounded-full border border-white/20 p-3 text-[#eee9df] transition hover:bg-white/10 md:hidden">
+      <a href="#contact" className="hidden items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] transition hover:bg-[#a87958] hover:text-white md:flex">Let's connect <ArrowUpRight size={13}/></a>
+      <button type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(open => !open)} className="rounded-full border border-[#d6d2c7] p-3 text-[#282a24] transition hover:bg-[#e8e5dc] md:hidden">
         {menuOpen ? <X size={20}/> : <Menu size={20}/>}
       </button>
     </nav>
-    <div id="mobile-navigation" className={`${menuOpen ? 'block' : 'hidden'} border-b border-white/15 bg-[#171a15] px-6 py-5 md:hidden`}>
+    <div id="mobile-navigation" className={`${menuOpen ? 'block' : 'hidden'} border-b border-[#d6d2c7] bg-[#eeece4] px-6 py-5 md:hidden`}>
       <div className="flex flex-col">
-        {links.map(([label, href]) => <a key={label} href={href} onClick={closeMenu} className="border-b border-white/10 py-4 text-xs uppercase tracking-[.18em] text-[#d4cec2] transition hover:text-[#c6a78c]">{label}</a>)}
+        {links.map(([label, href]) => <a key={label} href={href} onClick={closeMenu} className="border-b border-[#dedbd1] py-4 text-xs uppercase tracking-[.18em] text-[#d4cec2] transition hover:text-[#987457]">{label}</a>)}
         <a href="#contact" onClick={closeMenu} className="mt-5 inline-flex w-fit items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] text-[#171914]">Let's connect <ArrowUpRight size={13}/></a>
       </div>
     </div>
@@ -31,61 +31,61 @@ function Nav() {
 }
 
 function Hero() {
-  return <section id="top" className="grain relative min-h-[780px] overflow-hidden bg-[#10120f] px-5 pb-20 pt-36 md:min-h-[850px] md:px-12 md:pt-40">
+  return <section id="top" className="grain relative min-h-[780px] overflow-hidden bg-[#f7f5ef] px-5 pb-20 pt-36 md:min-h-[850px] md:px-12 md:pt-40">
     <div className="container-wide relative grid min-h-[650px] items-center gap-10 md:grid-cols-[1.05fr_.95fr]">
       <div className="relative z-10 max-w-[700px]">
         <div className="eyebrow reveal mb-8 flex items-center gap-3"><span className="h-px w-9 bg-[#a87958]"/> Education · Inclusion · Impact <span className="h-px w-9 bg-[#a87958]"/></div>
-        <h1 className="font-display reveal delay-1 text-[clamp(4rem,8.6vw,8.3rem)] leading-[.94] tracking-[-.055em]">Every learner<br/>deserves to <em className="font-normal text-[#b28a6c]">belong.</em></h1>
-        <p className="reveal delay-2 mt-8 max-w-[430px] text-sm leading-7 text-[#b6b2a8] md:text-base">I’m Olivia — a Special Needs Education graduate with a passion for <span className='font-bold'>inclusive learning</span>, <span className='font-bold'>learner development</span> and <span className='font-bold'>creating environments</span> where every individual can thrive.</p>
+        <h1 className="font-display reveal delay-1 text-[clamp(4rem,8.6vw,8.3rem)] leading-[.94] tracking-[-.055em]">Every learner<br/>deserves to <em className="font-normal text-[#987457]">belong.</em></h1>
+        <p className="reveal delay-2 mt-8 max-w-[430px] text-sm leading-7 text-[#696b60] md:text-base">I’m Olivia — a Special Needs Education graduate with a passion for <span className='font-bold'>inclusive learning</span>, <span className='font-bold'>learner development</span> and <span className='font-bold'>creating environments</span> where every individual can thrive.</p>
         <div className="reveal delay-2 mt-10 flex flex-wrap items-center gap-6">
           <a href="#about" className="group inline-flex items-center gap-4 rounded-full bg-[#c86f4c] px-6 py-4 text-[.68rem] font-semibold uppercase tracking-[.14em] text-[#171914] transition hover:bg-[#c6b5a1]">Discover my story <ArrowUpRight size={15} className="transition group-hover:translate-x-1 group-hover:-translate-y-1"/></a>
-          <a href="#journey" className="text-[.68rem] uppercase tracking-[.15em] text-[#c4beb3] hover:underline hover:text-white">View my journey</a>
+          <a href="#journey" className="text-[.68rem] uppercase tracking-[.15em] text-[#696b60] hover:underline hover:text-[#282a24]">View my journey</a>
         </div>
       </div>
       <div className="relative mx-auto mt-5 w-full max-w-[490px] md:mt-0 md:justify-self-end">
         <div className="absolute -left-8 top-[18%] h-[72%] w-[72%] rounded-full border border-[#a87958]/40"/>
-        <div className="arch-frame relative ml-auto h-[510px] w-[82%] bg-[#35382e] md:h-[620px]">
+        <div className="arch-frame relative ml-auto h-[510px] w-[82%] bg-[#d8d3c7] md:h-[620px]">
           <img src="/images/portrait1.jpg" alt="Olivia, a Special Needs Education graduate" className="h-full w-full object-cover"/>
         </div>
-        <div className="absolute -bottom-5 -left-2 max-w-[220px] border border-white/15 bg-[#1b1e18] p-5 shadow-2xl md:-left-12 md:bottom-8">
+        <div className="absolute -bottom-5 -left-2 max-w-[220px] border border-[#d6d2c7] bg-[#e8e5dc] p-5 shadow-2xl md:-left-12 md:bottom-8">
 
           <p className="font-display text-xl leading-snug">“Education should make room for every kind of mind.”</p>
           <p className="mt-3 text-[.58rem] uppercase tracking-[.18em] text-[#a9a397]">Personal motto</p>
         </div>
-        <div className="absolute -right-1 top-10 hidden -rotate-90 text-[.58rem] font-bold uppercase tracking-[.28em] text-[#ffffff] md:block">A practice rooted in empathy</div>
+        <div className="absolute -right-1 top-10 hidden -rotate-90 text-[.58rem] font-bold uppercase tracking-[.28em] text-[#3f4239] md:block">A practice rooted in empathy</div>
       </div>
     </div>
     <div className="container-wide absolute bottom-7 left-1/2 flex -translate-x-1/2 items-center justify-between px-1 text-[.58rem] uppercase tracking-[.2em] text-[#827f75] font-bold">
-      <span className='ml-1'>Based in Kenya</span><a href="#about" className="flex items-center gap-1 hover:text-white">Scroll to explore <ArrowDown size={13}/></a><span></span>
+      <span className='ml-1'>Based in Kenya</span><a href="#about" className="flex items-center gap-1 hover:text-[#282a24]">Scroll to explore <ArrowDown size={13}/></a><span></span>
     </div>
   </section>
 }
 
 function About() {
-  return <section id="about" className="relative isolate min-h-[680px] overflow-hidden bg-[#10120f] text-[#eee9df]">
+  return <section id="about" className="relative isolate min-h-[680px] overflow-hidden bg-[#f7f5ef] text-[#282a24]">
     <div
       aria-hidden="true"
       className="absolute inset-0 -z-20 bg-cover bg-center"
       style={{ backgroundImage: `url("${classroom}")` }}
     />
-    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#10120f]/20" />
-    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#10120f]/90 via-[#10120f]/65 to-[#10120f]/80" />
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#f7f5ef]/35" />
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#f7f5ef]/95 via-[#f7f5ef]/78 to-[#f7f5ef]/65" />
     <div className="container-wide grid min-h-[680px] items-center gap-12 px-5 py-24 md:grid-cols-[.8fr_1.2fr] md:gap-24 md:px-12 md:py-32">
       <div>
         <p className="eyebrow">01 — A little about me</p>
-        <h2 className="font-display mt-6 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Learning is<br/><em className="font-normal text-[#c6a78c]">personal.</em></h2>
+        <h2 className="font-display mt-6 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Learning is<br/><em className="font-normal text-[#987457]">personal.</em></h2>
         <div className="mt-10 h-px w-16 bg-[#a87958]" />
       </div>
       <div className="flex flex-col justify-center">
-        <p className="font-display text-2xl leading-relaxed text-[#f1ece3] md:text-[2rem]">   <span className="bg-[#a87958] text-[#e8dfc9] px-2 py-1 box-decoration-clone">
+        <p className="font-display text-2xl leading-relaxed text-[#282a24] md:text-[2rem]">   <span className="bg-[#a87958] text-[#e8dfc9] px-2 py-1 box-decoration-clone">
     I believe meaningful education begins when we recognise the individual behind every learning journey.
   </span></p>
-        <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#ffffff]">
+        <div className="mt-8 max-w-[590px] space-y-5 text-sm leading-8 text-[#3f4239]">
           <p>I hold a Bachelor of Education in Special Needs Education from Mount Kenya University, graduating with Second Class Honours (Upper Division). I intend to specialise further in Emotional and Behavioural Disorders, and I am interested in how thoughtful teaching, appropriate support and inclusive environments can help learners participate, develop and succeed.</p>
           <p>Through teaching practice and school experience, I have developed an interest in individualised learning support, positive behaviour approaches, collaboration with families and the practical work of making education more accessible.</p>
           <p>This portfolio brings together the experiences, skills and ideas that continue to shape my journey in education.</p>
         </div>
-        <a href="#journey" className="mt-10 inline-flex w-fit items-center gap-4 border-b border-[#c6a78c] pb-3 text-[.65rem] font-semibold uppercase tracking-[.17em] text-[#eee9df] transition hover:text-[#c6a78c]">Explore my journey <ArrowUpRight size={15}/></a>
+        <a href="#journey" className="mt-10 inline-flex w-fit items-center gap-4 border-b border-[#c6a78c] pb-3 text-[.65rem] font-semibold uppercase tracking-[.17em] text-[#282a24] transition hover:text-[#987457]">Explore my journey <ArrowUpRight size={15}/></a>
       </div>
     </div>
   </section>
@@ -97,15 +97,15 @@ const expertise = [
   ['04', 'Learning interventions', 'Adapting instructional strategies and learning activities to address specific educational needs, particularly in literacy and numeracy. Emphasises identifying learning difficulties, providing targeted support and encouraging learner confidence, engagement and progress.'],
 ]
 function Expertise() {
-  return <section id="expertise" className="section-pad bg-[#171a15]">
+  return <section id="expertise" className="section-pad bg-[#eeece4]">
     <div className="container-wide">
       <div className="flex flex-col justify-between gap-7 md:flex-row md:items-end">
-        <div><p className="eyebrow">02 — What I care about</p><h2 className="font-display mt-5 max-w-[650px] text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Areas of <em className="font-normal text-[#b28a6c]">focus.</em></h2></div>
-        <p className="max-w-[310px] text-sm leading-7 text-[#aaa69a]">The principles and practices that inform my approach to supporting diverse learners.</p>
+        <div><p className="eyebrow">02 — What I care about</p><h2 className="font-display mt-5 max-w-[650px] text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Areas of <em className="font-normal text-[#987457]">focus.</em></h2></div>
+        <p className="max-w-[310px] text-sm leading-7 text-[#737468]">The principles and practices that inform my approach to supporting diverse learners.</p>
       </div>
-      <div className="mt-16 border-t border-white/15">
-        {expertise.map(([number, title, description]) => <article key={number} className="group grid gap-4 border-b border-white/15 py-8 transition md:grid-cols-[80px_1fr_1fr] md:items-center md:py-10">
-          <span className="text-xs tracking-[.16em] text-[#a87958]">{number}</span><h3 className="font-display text-3xl transition group-hover:translate-x-2 group-hover:text-[#c6a78c] md:text-4xl">{title}</h3><p className="max-w-[390px] text-sm leading-7 text-[#aaa69a]">{description}</p>
+      <div className="mt-16 border-t border-[#d6d2c7]">
+        {expertise.map(([number, title, description]) => <article key={number} className="group grid gap-4 border-b border-[#d6d2c7] py-8 transition md:grid-cols-[80px_1fr_1fr] md:items-center md:py-10">
+          <span className="text-xs tracking-[.16em] text-[#a87958]">{number}</span><h3 className="font-display text-3xl transition group-hover:translate-x-2 group-hover:text-[#987457] md:text-4xl">{title}</h3><p className="max-w-[390px] text-sm leading-7 text-[#737468]">{description}</p>
         </article>)}
       </div>
     </div>
@@ -121,7 +121,7 @@ function Journey() {
     ['Apr 2023 – Apr 2024', 'Educational Volunteer Teacher', 'Rean Academy · Kericho', 'Taught English to upper-primary learners, assisted with lesson planning and classroom management, monitored learner progress, and used positive reinforcement and classroom activities to support pupils’ development. Also mentored new volunteers and modelled teaching strategies.'],
     ['Sep 2022 – Dec 2025', 'Bachelor of Education in Special Needs Education · Second Class Honours (Upper Division)', 'Mount Kenya University · Thika', 'Completed undergraduate studies in Special Needs Education, including special and inclusive education, educational assessment and early intervention, IEP development, child development, curriculum adaptation, assistive technology, guidance, counselling and behaviour management. Intends to specialise further in Emotional and Behavioural Disorders.'],
   ]
-  return <section id="journey" className="bg-[#d9d1c4] text-[#20221c]">
+  return <section id="journey" className="bg-[#e9e5da] text-[#20221c]">
     <div className="container-wide grid gap-0 md:grid-cols-[.9fr_1.1fr]">
       <div className="relative isolate flex min-h-[560px] flex-col justify-start overflow-hidden px-6 py-16 sm:px-10 md:min-h-full md:px-12 md:py-20">
         <img
@@ -131,13 +131,13 @@ function Journey() {
           loading="lazy"
           className="absolute inset-0 -z-20 h-full w-full scale-105 object-cover object-center blur-[0.5px]"
         />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#d9d1c4]/60" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#e9e5da]/60" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#d9d1c4]/65 via-[#d9d1c4]/45 to-[#d9d1c4]/75" />
         <p className="eyebrow !text-[#8b684e]">03 — The path so far</p>
         <h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">A journey<br/>of <em className="font-normal text-[#96765e]">learning.</em></h2>
         <p className="mt-7 max-w-[360px] text-sm leading-7 text-[#56554d]">Each experience has helped shape my understanding of learners, classrooms and the possibilities of inclusive education.</p>
       </div>
-      <div className="bg-[#eee9df] px-6 py-16 sm:px-10 md:px-12 md:py-20">
+      <div className="bg-[#fbfaf6] px-6 py-16 sm:px-10 md:px-12 md:py-20">
         <div className="relative border-l border-[#a99b89] pl-7 md:pl-10">
           {items.map(([year, role, place, detail], index) => <article key={`${year}-${role}`} className="journey-item relative pb-12 last:pb-0">
             <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#eee9df] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
@@ -179,61 +179,61 @@ function Projects() {
     },
   ]
 
-  return <section id="projects" className="relative isolate overflow-hidden bg-[#171a15] px-5 py-24 text-[#eee9df] md:px-12 md:py-32">
-    <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-10 -z-10 select-none font-display text-[23rem] leading-none tracking-[-.1em] text-white/[.025]">04</div>
+  return <section id="projects" className="relative isolate overflow-hidden bg-[#eeece4] px-5 py-24 text-[#282a24] md:px-12 md:py-32">
+    <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-10 -z-10 select-none font-display text-[23rem] leading-none tracking-[-.1em] text-[#282a24]/[.025]">04</div>
     <div className="container-wide">
       <div className="grid gap-10 md:grid-cols-[1.1fr_.9fr] md:items-end">
         <div>
           <p className="eyebrow">04 — Practice in action</p>
-          <h2 className="font-display mt-6 max-w-[700px] text-5xl leading-[1.04] tracking-[-.045em] md:text-7xl">Learning made<br/><em className="font-normal text-[#c6a78c]">practical.</em></h2>
+          <h2 className="font-display mt-6 max-w-[700px] text-5xl leading-[1.04] tracking-[-.045em] md:text-7xl">Learning made<br/><em className="font-normal text-[#987457]">practical.</em></h2>
         </div>
         <div className="max-w-[430px] md:justify-self-end">
           <div className="mb-6 h-px w-16 bg-[#a87958]"/>
-          <p className="text-sm leading-8 text-[#c1bdb2]">For me, educational practice is found in the everyday work of understanding learners, planning meaningful support and creating opportunities to participate.</p>
+          <p className="text-sm leading-8 text-[#696b60]">For me, educational practice is found in the everyday work of understanding learners, planning meaningful support and creating opportunities to participate.</p>
           <p className="mt-4 text-xs uppercase tracking-[.15em] text-[#a87958]">A selection of classroom-based experience</p>
         </div>
       </div>
       <div className="mt-16 grid gap-4 lg:grid-cols-3">
-        {practiceAreas.map(item => <article key={item.number} className="group relative flex min-h-[350px] flex-col overflow-hidden border border-white/15 bg-[#20241d] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#a87958]/70 hover:bg-[#252920] md:p-8">
-          <div aria-hidden="true" className="absolute -right-3 top-2 font-display text-8xl leading-none text-white/[.035] transition group-hover:text-[#c6a78c]/10">{item.number}</div>
+        {practiceAreas.map(item => <article key={item.number} className="group relative flex min-h-[350px] flex-col overflow-hidden border border-[#d6d2c7] bg-[#e9e6dc] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#a87958]/70 hover:bg-[#e0ddd2] md:p-8">
+          <div aria-hidden="true" className="absolute -right-3 top-2 font-display text-8xl leading-none text-[#282a24]/[.035] transition group-hover:text-[#987457]/10">{item.number}</div>
           <div className="flex items-center justify-between">
-            <span className="text-[.62rem] tracking-[.18em] text-[#b28a6c]">{item.number} / 03</span>
-            <span className="flex h-11 w-11 items-center justify-center border border-[#a87958]/50 text-[#c6a78c] transition group-hover:bg-[#a87958] group-hover:text-[#171a15]">{item.icon}</span>
+            <span className="text-[.62rem] tracking-[.18em] text-[#987457]">{item.number} / 03</span>
+            <span className="flex h-11 w-11 items-center justify-center border border-[#a87958]/50 text-[#987457] transition group-hover:bg-[#a87958] group-hover:text-[#171a15]">{item.icon}</span>
           </div>
           <p className="mt-12 text-[.6rem] font-semibold uppercase tracking-[.18em] text-[#a9a397]">{item.label}</p>
-          <h3 className="font-display mt-3 text-2xl leading-snug text-[#f1ece3] md:text-[1.8rem]">{item.title}</h3>
-          <p className="mt-4 text-sm leading-7 text-[#b7b3a8]">{item.description}</p>
+          <h3 className="font-display mt-3 text-2xl leading-snug text-[#282a24] md:text-[1.8rem]">{item.title}</h3>
+          <p className="mt-4 text-sm leading-7 text-[#696b60]">{item.description}</p>
           <div className="mt-auto flex items-center gap-3 pt-9">
             <span className="h-px w-7 bg-[#a87958]"/>
-            <span className="text-[.56rem] font-semibold uppercase tracking-[.16em] text-[#c6a78c]">{item.detail}</span>
+            <span className="text-[.56rem] font-semibold uppercase tracking-[.16em] text-[#987457]">{item.detail}</span>
           </div>
         </article>)}
       </div>
-      <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mt-12 flex flex-col gap-3 border-t border-[#dedbd1] pt-6 sm:flex-row sm:items-center sm:justify-between">
         <p className="max-w-[560px] text-xs leading-6 text-[#918f84]">These examples reflect practical teaching experience rather than standalone projects. Learner information is kept private.</p>
-        <a href="#contact" className="inline-flex w-fit items-center gap-3 text-[.62rem] font-semibold uppercase tracking-[.17em] text-[#d1b59c] transition hover:text-white">Connect about my practice <ArrowUpRight size={14}/></a>
+        <a href="#contact" className="inline-flex w-fit items-center gap-3 text-[.62rem] font-semibold uppercase tracking-[.17em] text-[#987457] transition hover:text-[#282a24]">Connect about my practice <ArrowUpRight size={14}/></a>
       </div>
     </div>
   </section>
 }
 function Community() {
-  return <section id="community" className="relative isolate min-h-[620px] overflow-hidden bg-[#10120f] text-[#eee9df]">
+  return <section id="community" className="relative isolate min-h-[620px] overflow-hidden bg-[#f7f5ef] text-[#282a24]">
     <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2200&q=90" alt="Illustrative photograph representing community and youth engagement" className="absolute inset-0 -z-20 h-full w-full object-cover object-center"/>
-    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#10120f]/90 via-[#10120f]/55 to-[#10120f]/20"/>
-    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#10120f]/15"/>
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#f7f5ef]/95 via-[#f7f5ef]/78 to-[#f7f5ef]/35"/>
+    <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#f7f5ef]/15"/>
     <div className="container-wide flex min-h-[620px] items-end px-5 py-20 md:items-center md:px-12 md:py-28">
       <div className="max-w-[650px]">
         <p className="eyebrow">05 — Beyond the classroom</p>
-        <h2 className="font-display mt-6 text-5xl leading-[1.05] tracking-[-.04em] md:text-7xl">Learning through<br/><em className="font-normal text-[#d0ad8c]">community.</em></h2>
+        <h2 className="font-display mt-6 text-5xl leading-[1.05] tracking-[-.04em] md:text-7xl">Learning through<br/><em className="font-normal text-[#987457]">community.</em></h2>
         <div className="mt-8 h-px w-16 bg-[#c6a78c]"/>
         <div className="mt-8 max-w-[480px] border-l border-[#c6a78c]/70 pl-5">
-          <p className="text-[.62rem] uppercase tracking-[.2em] text-[#d0ad8c]">Future aspiration · Illustrative image</p>
+          <p className="text-[.62rem] uppercase tracking-[.2em] text-[#987457]">Future aspiration · Illustrative image</p>
           <h3 className="font-display mt-3 text-3xl">Elysium+</h3>
           <p className="mt-2 text-xs uppercase tracking-[.12em] text-[#e0d8ca]">A community initiative in development</p>
-          <p className="mt-5 text-sm leading-7 text-[#eee9df]">Elysium+ represents an aspiration to engage beyond academic settings, contribute to community activities and create opportunities for young people to grow through service.</p>
+          <p className="mt-5 text-sm leading-7 text-[#282a24]">Elysium+ represents an aspiration to engage beyond academic settings, contribute to community activities and create opportunities for young people to grow through service.</p>
         </div>
       </div>
-      <span className="absolute bottom-7 right-6 hidden text-[.58rem] uppercase tracking-[.2em] text-white/70 md:block">COMMUNITY / 01</span>
+      <span className="absolute bottom-7 right-6 hidden text-[.58rem] uppercase tracking-[.2em] text-[#282a24]/70 md:block">COMMUNITY / 01</span>
     </div>
   </section>
 }
@@ -241,41 +241,41 @@ function Community() {
 function Contact() {
   // Confirm this address with Olivia before publishing.
   const contactEmail = 'chepkemoiolivia67@gmail.com'
-  return <footer id="contact" className="relative isolate overflow-hidden bg-[#10120f] px-5 pb-8 pt-20 text-[#eee9df] md:px-12 md:pt-28">
-    <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-16 -z-10 select-none font-display text-[28vw] leading-none tracking-[-.08em] text-white/[.025]">O.</div>
+  return <footer id="contact" className="relative isolate overflow-hidden bg-[#f7f5ef] px-5 pb-8 pt-20 text-[#282a24] md:px-12 md:pt-28">
+    <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-16 -z-10 select-none font-display text-[28vw] leading-none tracking-[-.08em] text-[#282a24]/[.025]">O.</div>
     <div className="container-wide">
-      <div className="flex items-center justify-between border-b border-white/15 pb-6 text-[.6rem] uppercase tracking-[.2em] text-[#aaa69a]">
+      <div className="flex items-center justify-between border-b border-[#d6d2c7] pb-6 text-[.6rem] uppercase tracking-[.2em] text-[#737468]">
         <span>06 — Start a conversation</span><span>Open to meaningful connections</span>
       </div>
       <div className="grid gap-14 py-16 md:grid-cols-[1.3fr_.7fr] md:items-end md:py-24">
         <div>
           <p className="eyebrow">The future starts here</p>
-          <h2 className="font-display mt-7 text-[clamp(4rem,10vw,9.5rem)] leading-[.82] tracking-[-.07em]">Let's<br/><em className="font-normal text-[#c6a78c]">connect.</em></h2>
+          <h2 className="font-display mt-7 text-[clamp(4rem,10vw,9.5rem)] leading-[.82] tracking-[-.07em]">Let's<br/><em className="font-normal text-[#987457]">connect.</em></h2>
         </div>
         <div className="max-w-[360px] md:justify-self-end">
-          <p className="text-sm leading-7 text-[#aaa69a]">Interested in inclusive education, collaboration or simply sharing ideas? I would be glad to hear from you.</p>
-          <a href={`mailto:${contactEmail}`} className="group mt-9 inline-flex w-full items-center justify-between border-y border-[#a87958] py-5 text-[.68rem] font-semibold uppercase tracking-[.16em] transition hover:text-[#c6a78c]">
-            <span>Get in touch</span><span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#a87958] transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#a87958] group-hover:text-[#10120f]"><ArrowUpRight size={18}/></span>
+          <p className="text-sm leading-7 text-[#737468]">Interested in inclusive education, collaboration or simply sharing ideas? I would be glad to hear from you.</p>
+          <a href={`mailto:${contactEmail}`} className="group mt-9 inline-flex w-full items-center justify-between border-y border-[#a87958] py-5 text-[.68rem] font-semibold uppercase tracking-[.16em] transition hover:text-[#987457]">
+            <span>Get in touch</span><span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#a87958] transition group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#a87958] group-hover:text-[#282a24]"><ArrowUpRight size={18}/></span>
           </a>
-          <p className="mt-4 break-all text-xs text-[#aaa69a]">{contactEmail}</p>
-          <a href="/docs/olivia_chepkemoi.pdf" download="Olivia-Chepkemoi-CV.pdf" className="mt-5 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[.14em] text-[#c6a78c] transition hover:text-white">Download my CV <ArrowDown size={14}/></a>
+          <p className="mt-4 break-all text-xs text-[#737468]">{contactEmail}</p>
+          <a href="/docs/olivia_chepkemoi.pdf" download="Olivia-Chepkemoi-CV.pdf" className="mt-5 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[.14em] text-[#987457] transition hover:text-[#282a24]">Download my CV <ArrowDown size={14}/></a>
           <div className="mt-8 flex items-center gap-5" aria-label="Contact and professional profiles">
-            <a href="https://wa.me/254768912573" target="_blank" rel="noopener noreferrer" aria-label="Start a WhatsApp chat with Olivia" title="WhatsApp" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
+            <a href="https://wa.me/254768912573" target="_blank" rel="noopener noreferrer" aria-label="Start a WhatsApp chat with Olivia" title="WhatsApp" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d6d2c7] text-[#987457] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#282a24]">
               <MessageCircle size={19} />
             </a>
-            <a href="https://www.linkedin.com/in/olivia-chepkemoi-2673643a7" target="_blank" rel="noopener noreferrer" aria-label="Olivia on LinkedIn" title="LinkedIn" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
+            <a href="https://www.linkedin.com/in/olivia-chepkemoi-2673643a7" target="_blank" rel="noopener noreferrer" aria-label="Olivia on LinkedIn" title="LinkedIn" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d6d2c7] text-[#987457] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#282a24]">
               <Linkedin size={19} />
             </a>
-            <a href={`mailto:${contactEmail}`} aria-label="Email Olivia" title="Email" className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-[#c6a78c] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#10120f]">
+            <a href={`mailto:${contactEmail}`} aria-label="Email Olivia" title="Email" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d6d2c7] text-[#987457] transition hover:border-[#c6a78c] hover:bg-[#c6a78c] hover:text-[#282a24]">
               <Mail size={19} />
             </a>
           </div>
         </div>
       </div>
-      <div className="flex flex-col justify-between gap-5 border-t border-white/15 pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#827f75] md:flex-row">
-        <a href="#top" className="font-display text-xl tracking-[.08em] text-[#eee9df]">OLIVIA.</a>
+      <div className="flex flex-col justify-between gap-5 border-t border-[#d6d2c7] pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#827f75] md:flex-row">
+        <a href="#top" className="font-display text-xl tracking-[.08em] text-[#282a24]">OLIVIA.</a>
         <span>Special Needs Education · Kenya</span>
-        <span>© {new Date().getFullYear()} · Powered by <a href="https://joseph-workbench.netlify.app/#top" target="_blank" rel="noopener noreferrer" className="text-[#c6a78c]"><strong>JW.</strong></a></span>
+        <span>© {new Date().getFullYear()} · Powered by <a href="https://joseph-workbench.netlify.app/#top" target="_blank" rel="noopener noreferrer" className="text-[#987457]"><strong>JW.</strong></a></span>
       </div>
     </div>
   </footer>
