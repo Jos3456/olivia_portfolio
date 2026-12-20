@@ -16,11 +16,12 @@ A responsive, editorial-style professional portfolio for an educator with a Bach
 The experience timeline is based on the Europass CV supplied for this portfolio:
 
 - **B.Ed. in Special Needs Education**, Mount Kenya University — September 2022 to December 2025.
-- **Examination support**, Brookhouse International School, Runda — April to June 2026.
+- **Examination Scribe**, Brookhouse International School, Runda — April to June 2026.
 - **Homeschool tutor**, private clients — January to March 2026.
 - **Inclusive Teaching Assistant**, St. George’s Junior School, Ruiru — May to August 2025.
 - **Teaching experience**, Kenyatta Secondary School, Ruiru — May to August 2024.
 - **Educational Volunteer Teacher**, Rean Academy, Kericho — April 2023 to April 2024.
+- **B.Ed. in Special Needs Education**, Mount Kenya University, Thika — September 2022 to December 2025.
 
 Descriptions are concise summaries of the responsibilities listed in the CV. The portfolio does not publish learner names or other identifying student information.
 
