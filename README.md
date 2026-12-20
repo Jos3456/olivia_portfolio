@@ -1,12 +1,43 @@
-# Olivia — Personal Professional Portfolio
+# Olivia — Professional Portfolio
 
-A responsive editorial-style portfolio built with React, Vite and Tailwind CSS v4.
+A responsive, editorial-style professional portfolio for an educator with a Bachelor of Education in Special Needs Education from Mount Kenya University. Built with React, Vite and Tailwind CSS v4.
 
-## Requirements
+## Portfolio sections
+
+- **About** — educational background and approach to inclusive learning.
+- **Expertise** — inclusive education, individualised support, positive behaviour support and learning interventions.
+- **Journey** — education and practical experience, presented in reverse chronological order.
+- **Practice in action** — examples of instructional adaptation, individual support planning and classroom practice.
+- **Community** — youth volunteering with Elysium+.
+- **Contact** — email, WhatsApp and LinkedIn links.
+
+## Education and experience represented
+
+The experience timeline is based on the Europass CV supplied for this portfolio:
+
+- **B.Ed. in Special Needs Education**, Mount Kenya University — September 2022 to December 2025.
+- **Examination support**, Brookhouse International School, Runda — April to June 2026.
+- **Homeschool tutor**, private clients — January to March 2026.
+- **Inclusive Teaching Assistant**, St. George’s Junior School, Ruiru — May to August 2025.
+- **Teaching experience**, Kenyatta Secondary School, Ruiru — May to August 2024.
+- **Educational Volunteer Teacher**, Rean Academy, Kericho — April 2023 to April 2024.
+
+Descriptions are concise summaries of the responsibilities listed in the CV. The portfolio does not publish learner names or other identifying student information.
+
+## Contact
+
+- Email: [chepkemoiolivia67@gmail.com](mailto:chepkemoiolivia67@gmail.com)
+- WhatsApp: [Start a conversation](https://wa.me/254768912573)
+- LinkedIn: [Olivia Chepkemoi](https://www.linkedin.com/in/olivia-chepkemoi-2673643a7)
+
+## Run locally
+
+### Requirements
+
 - Node.js 20.19+ or 22.12+
 - npm
 
-## Run locally
+### Install dependencies and start the development server
 
 ```bash
 npm install
@@ -15,18 +46,40 @@ npm run dev
 
 Open the local URL printed by Vite (normally http://localhost:5173).
 
-## Production build
+### Production build and preview
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## First content updates
+## Project structure
 
-1. Replace the temporary portrait URL in `src/main.jsx` (`portrait`) with Olivia's approved portrait.
-2. Replace `hello@example.com` in the contact section with her professional email.
-3. Verify the experience dates, institution names and descriptions before publishing.
-4. Add her CV, certificates and approved work samples when ready.
+```
+public/
+  docs/
+    olivia_chepkemoi.pdf
+  images/
+    portrait1.jpg
+src/
+  main.jsx
+  index.css
+index.html
+```
 
-The current copy is starter content. Confirm every statement with Olivia before publishing. Student information and school-related examples should be anonymised and shared only with appropriate permission.
+The CV in `public/docs/` is intended as a downloadable public document. Confirm that Olivia approves publishing the CV and its personal contact details before deployment.
+
+## Content and privacy checks before publishing
+
+- Confirm the public display name. The supplied CV spells the name “Oliva Sigei Chepkemoi”, while the portfolio uses “Olivia”.
+- Confirm the degree classification and any specialisation wording against the official academic transcript; the supplied CV does not state a class of degree or a named specialisation.
+- Confirm the Elysium+ volunteering description and replace the illustrative stock photograph with an approved, authentic image when available.
+- Obtain permission before publishing photographs of other people, especially children.
+- Keep learner identities and confidential school or examination information private.
+
+## Technology
+
+- React
+- Vite
+- Tailwind CSS v4
+- Lucide React icons
