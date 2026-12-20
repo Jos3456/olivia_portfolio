@@ -128,9 +128,9 @@ function Journey() {
           alt=""
           aria-hidden="true"
           loading="lazy"
-          className="absolute inset-0 -z-20 h-full w-full scale-105 object-cover object-center blur-[3px]"
+          className="absolute inset-0 -z-20 h-full w-full scale-105 object-cover object-center blur-[0.5px]"
         />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#d9d1c4]/80" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#d9d1c4]/60" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#d9d1c4]/65 via-[#d9d1c4]/45 to-[#d9d1c4]/75" />
         <p className="eyebrow !text-[#8b684e]">03 — The path so far</p>
         <h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">A journey<br/>of <em className="font-normal text-[#96765e]">learning.</em></h2>
