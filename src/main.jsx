@@ -114,11 +114,12 @@ function Expertise() {
 
 function Journey() {
   const items = [
-    ['Apr – Jun 2026', 'Examination Support', <a href="https://www.brookhouse.ac.ke/runda-school-nairobi" target="_blank" rel="noopener noreferrer">Brookhouse International School →</a>, 'Supported examination processes by recording learners’ responses accurately, maintaining confidentiality and working with teachers and examination staff to support clear documentation and smooth assessment procedures.'],
+    ['Apr – Jun 2026', 'Examination Scribe', <a href="https://www.brookhouse.ac.ke/runda-school-nairobi" target="_blank" rel="noopener noreferrer">Brookhouse International School →</a>, 'Supported examination processes by recording learners’ responses accurately, maintaining confidentiality and working with teachers and examination staff to support clear documentation and smooth assessment procedures.'],
     ['Jan – Mar 2026', 'Homeschool Tutor | Private Clients', 'Kitengela, Athi River and Mlolongo', 'Provided one-to-one tutoring for a Year 2 learner following the British Curriculum. Adapted teaching methods and activities to individual learning needs, supported literacy, numeracy and homework, and encouraged confidence and engagement.'],
     ['May – Aug 2025', 'Inclusive Teaching Assistant', <a href="https://sites.google.com/view/st-georges-comprehensive/?pli=1&authuser=0/" target="_blank" rel="noopener noreferrer">St. George’s Junior School →</a>, 'Supported inclusive classroom practice through assistive devices and technology, learner assessments, differentiated and visual or auditory teaching approaches, and targeted literacy activities for learners with learning disabilities. Also contributed to classroom discussions and progress reporting.'],
     ['May – Aug 2024', 'Teaching Experience', <a href="https://www.secondarykenyatta.ac.ke/" target="_blank" rel="noopener noreferrer">Kenyatta Secondary School →</a>, 'Used engaging instructional strategies and consistent behaviour-support approaches. Monitored and documented learner behaviour, communicated with parents, teachers and support staff, and collaborated with multidisciplinary teams to review progress and adjust interventions.'],
     ['Apr 2023 – Apr 2024', 'Educational Volunteer Teacher', 'Rean Academy · Kericho', 'Taught English to upper-primary learners, assisted with lesson planning and classroom management, monitored learner progress, and used positive reinforcement and classroom activities to support pupils’ development. Also mentored new volunteers and modelled teaching strategies.'],
+    ['Sep 2022 – Dec 2025', 'Bachelor of Education in Special Needs Education', 'Mount Kenya University · Thika', 'Completed undergraduate studies in Special Needs Education, including special and inclusive education, educational assessment and early intervention, IEP development, child development, curriculum adaptation, assistive technology, guidance, counselling and behaviour management.'],
   ]
   return <section id="journey" className="bg-[#d9d1c4] text-[#20221c]">
     <div className="container-wide grid gap-0 md:grid-cols-[.9fr_1.1fr]">
@@ -140,7 +141,7 @@ function Journey() {
         <div className="relative border-l border-[#a99b89] pl-7 md:pl-10">
           {items.map(([year, role, place, detail], index) => <article key={`${year}-${role}`} className="journey-item relative pb-12 last:pb-0">
             <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#eee9df] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
-            <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1"><span className="text-xs tracking-[.16em] text-[#8b684e]">{year}</span><span className="text-[.58rem] uppercase tracking-[.16em] text-[#8d877b]">0{index + 1} / 05</span></div>
+            <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1"><span className="text-xs tracking-[.16em] text-[#8b684e]">{year}</span><span className="text-[.58rem] uppercase tracking-[.16em] text-[#8d877b]">0{index + 1} / 06</span></div>
             <h3 className="font-display mt-3 text-2xl md:text-3xl">{role}</h3>
             <p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p>
             <p className="mt-4 max-w-[450px] text-sm leading-7 text-[#68665d]">{detail}</p>
