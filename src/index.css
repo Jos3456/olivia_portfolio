@@ -66,3 +66,9 @@ button { font: inherit; }
   letter-spacing: .13em;
   line-height: 1;
 }
+
+.cta-light,
+.cta-light:visited,
+.cta-light:hover {
+  color: #fff !important;
+}
