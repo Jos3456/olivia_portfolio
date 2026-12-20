@@ -65,7 +65,7 @@ function About() {
   return <section id="about" className="relative isolate min-h-[680px] overflow-hidden bg-[#10120f] text-[#eee9df]">
     <div
       aria-hidden="true"
-      className="absolute inset-0 -z-20 bg-cover bg-center bg-fixed"
+      className="absolute inset-0 -z-20 bg-cover bg-center"
       style={{ backgroundImage: `url("${classroom}")` }}
     />
     <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#10120f]/20" />
