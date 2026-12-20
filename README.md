@@ -60,7 +60,7 @@ npm run preview
 ```
 public/
   docs/
-    olivia_chepkemoi.pdf  # Public CV — residential address removed
+    olivia_chepkemoi.pdf  # Add the privacy-edited public CV here before deployment
   images/
     portrait1.jpg
 src/
@@ -71,7 +71,7 @@ index.html
 
 ## Privacy and publishing notes
 
-- The downloadable CV must not contain Olivia's residential address. Use the privacy-edited PDF for the public copy.
+- The downloadable CV link expects `public/docs/olivia_chepkemoi.pdf`. The original public copy has been removed because it contained Olivia's residential address. Add the privacy-edited PDF at this path before deploying.
 - Confirm Olivia approves publishing her CV and its personal contact details.
 - Replace the illustrative Elysium+ photograph with an approved authentic image when available. Do not imply that the current stock photograph depicts Olivia or her volunteering activities.
 - Obtain permission before publishing photographs of other people, especially children.
