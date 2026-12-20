@@ -12,9 +12,9 @@ function Nav() {
 
   return <header className="absolute inset-x-0 top-0 z-20 px-5 md:px-12">
     <nav aria-label="Main navigation" className="container-wide flex h-24 items-center justify-between border-b border-[#d6d2c7]">
-      <a href="#top" onClick={closeMenu} className="brand-script text-6xl text-[#AEA295] transition-colors hover:text-[#F2EBDD]">Olivia<span className="text-[#a87958]">.</span><br/></a>
+      <a href="#top" onClick={closeMenu} className="brand-script text-6xl text-[#737468] transition-colors hover:text-[#282a24]">Olivia<span className="text-[#a87958]">.</span><br/></a>
       <div className="hidden items-center gap-9 md:flex">
-        {links.map(([label, href]) => <a key={label} href={href} className="text-[.68rem] uppercase tracking-[.18em] text-[#c6c0b5] transition hover:text-[#282a24]">{label}</a>)}
+        {links.map(([label, href]) => <a key={label} href={href} className="text-[.68rem] uppercase tracking-[.18em] text-[#696b60] transition hover:text-[#282a24]">{label}</a>)}
       </div>
       <a href="#contact" className="hidden items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] transition hover:bg-[#a87958] hover:text-white md:flex">Let's connect <ArrowUpRight size={13}/></a>
       <button type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(open => !open)} className="rounded-full border border-[#d6d2c7] p-3 text-[#282a24] transition hover:bg-[#e8e5dc] md:hidden">
@@ -23,7 +23,7 @@ function Nav() {
     </nav>
     <div id="mobile-navigation" className={`${menuOpen ? 'block' : 'hidden'} border-b border-[#d6d2c7] bg-[#eeece4] px-6 py-5 md:hidden`}>
       <div className="flex flex-col">
-        {links.map(([label, href]) => <a key={label} href={href} onClick={closeMenu} className="border-b border-[#dedbd1] py-4 text-xs uppercase tracking-[.18em] text-[#d4cec2] transition hover:text-[#987457]">{label}</a>)}
+        {links.map(([label, href]) => <a key={label} href={href} onClick={closeMenu} className="border-b border-[#dedbd1] py-4 text-xs uppercase tracking-[.18em] text-[#696b60] transition hover:text-[#987457]">{label}</a>)}
         <a href="#contact" onClick={closeMenu} className="mt-5 inline-flex w-fit items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] text-[#171914]">Let's connect <ArrowUpRight size={13}/></a>
       </div>
     </div>
@@ -50,7 +50,7 @@ function Hero() {
         <div className="absolute -bottom-5 -left-2 max-w-[220px] border border-[#d6d2c7] bg-[#e8e5dc] p-5 shadow-2xl md:-left-12 md:bottom-8">
 
           <p className="font-display text-xl leading-snug">“Education should make room for every kind of mind.”</p>
-          <p className="mt-3 text-[.58rem] uppercase tracking-[.18em] text-[#a9a397]">Personal motto</p>
+          <p className="mt-3 text-[.58rem] uppercase tracking-[.18em] text-[#737468]">Personal motto</p>
         </div>
         <div className="absolute -right-1 top-10 hidden -rotate-90 text-[.58rem] font-bold uppercase tracking-[.28em] text-[#3f4239] md:block">A practice rooted in empathy</div>
       </div>
@@ -140,7 +140,7 @@ function Journey() {
       <div className="bg-[#fbfaf6] px-6 py-16 sm:px-10 md:px-12 md:py-20">
         <div className="relative border-l border-[#a99b89] pl-7 md:pl-10">
           {items.map(([year, role, place, detail], index) => <article key={`${year}-${role}`} className="journey-item relative pb-12 last:pb-0">
-            <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#eee9df] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
+            <span aria-hidden="true" className="absolute -left-[2.03rem] top-1.5 h-3 w-3 rounded-full border-2 border-[#fbfaf6] bg-[#9a765d] ring-1 ring-[#9a765d] md:-left-[2.78rem]"/>
             <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1"><span className="text-xs tracking-[.16em] text-[#8b684e]">{year}</span><span className="text-[.58rem] uppercase tracking-[.16em] text-[#8d877b]">0{index + 1} / 06</span></div>
             <h3 className="font-display mt-3 text-2xl md:text-3xl">{role}</h3>
             <p className="mt-2 text-[.65rem] font-semibold uppercase tracking-[.14em] text-[#7d6049]">{place}</p>
@@ -198,9 +198,9 @@ function Projects() {
           <div aria-hidden="true" className="absolute -right-3 top-2 font-display text-8xl leading-none text-[#282a24]/[.035] transition group-hover:text-[#987457]/10">{item.number}</div>
           <div className="flex items-center justify-between">
             <span className="text-[.62rem] tracking-[.18em] text-[#987457]">{item.number} / 03</span>
-            <span className="flex h-11 w-11 items-center justify-center border border-[#a87958]/50 text-[#987457] transition group-hover:bg-[#a87958] group-hover:text-[#171a15]">{item.icon}</span>
+            <span className="flex h-11 w-11 items-center justify-center border border-[#a87958]/50 text-[#987457] transition group-hover:bg-[#a87958] group-hover:text-[#282a24]">{item.icon}</span>
           </div>
-          <p className="mt-12 text-[.6rem] font-semibold uppercase tracking-[.18em] text-[#a9a397]">{item.label}</p>
+          <p className="mt-12 text-[.6rem] font-semibold uppercase tracking-[.18em] text-[#737468]">{item.label}</p>
           <h3 className="font-display mt-3 text-2xl leading-snug text-[#282a24] md:text-[1.8rem]">{item.title}</h3>
           <p className="mt-4 text-sm leading-7 text-[#696b60]">{item.description}</p>
           <div className="mt-auto flex items-center gap-3 pt-9">
@@ -229,7 +229,7 @@ function Community() {
         <div className="mt-8 max-w-[480px] border-l border-[#c6a78c]/70 pl-5">
           <p className="text-[.62rem] uppercase tracking-[.2em] text-[#987457]">Future aspiration · Illustrative image</p>
           <h3 className="font-display mt-3 text-3xl">Elysium+</h3>
-          <p className="mt-2 text-xs uppercase tracking-[.12em] text-[#e0d8ca]">A community initiative in development</p>
+          <p className="mt-2 text-xs uppercase tracking-[.12em] text-[#696b60]">A community initiative in development</p>
           <p className="mt-5 text-sm leading-7 text-[#282a24]">Elysium+ represents an aspiration to engage beyond academic settings, contribute to community activities and create opportunities for young people to grow through service.</p>
         </div>
       </div>
