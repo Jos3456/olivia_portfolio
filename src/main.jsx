@@ -52,7 +52,7 @@ function Hero() {
           <p className="font-display text-xl leading-snug">“Education should make room for every kind of mind.”</p>
           <p className="mt-3 text-[.58rem] uppercase tracking-[.18em] text-[#737468]">Personal motto</p>
         </div>
-        <div className="absolute -right-1 top-10 hidden -rotate-90 text-[.58rem] font-bold uppercase tracking-[.28em] text-[#3f4239] md:block">A practice rooted in empathy</div>
+        <div className="absolute -right-1 top-10 hidden -rotate-90 text-[.58rem] font-bold uppercase tracking-[.28em] text-[#000000] md:block">A practice rooted in empathy</div>
       </div>
     </div>
     <div className="container-wide absolute bottom-7 left-1/2 flex -translate-x-1/2 items-center justify-between px-1 text-[.58rem] uppercase tracking-[.2em] text-[#827f75] font-bold">
@@ -134,7 +134,7 @@ function Journey() {
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[#171a15]/45" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#171a15]/35 via-[#171a15]/48 to-[#171a15]/65" />
         <p className="eyebrow !text-[#e0c4a8]">03 — The path so far</p>
-        <h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">A journey<br/>of <em className="font-normal text-[#e0c4a8]">learning.</em></h2>
+        <h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl text-white">A journey<br/>of <em className="font-normal text-[#e0c4a8]">learning.</em></h2>
         <p className="mt-7 max-w-[360px] text-sm leading-7 text-[#eee9df]">Each experience has helped shape my understanding of learners, classrooms and the possibilities of inclusive education.</p>
       </div>
       <div className="bg-[#fbfaf6] px-6 py-16 sm:px-10 md:px-12 md:py-20">
