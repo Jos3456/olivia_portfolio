@@ -1,13 +1,13 @@
 import React, { useState } from 'react'
 import { createRoot } from 'react-dom/client'
-import { ArrowDown, ArrowUpRight, Menu, X, Linkedin, Mail, MessageCircle } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Menu, X, Linkedin, Mail, MessageCircle, BookOpen, ClipboardList, UsersRound } from 'lucide-react'
 import './index.css'
 
 const classroom = 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85'
 
 function Nav() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const links = [['About', '#about'], ['Expertise', '#expertise'], ['Journey', '#journey'], ['Projects', '#projects'], ['Contact', '#contact']]
+  const links = [['About', '#about'], ['Expertise', '#expertise'], ['Journey', '#journey'], ['Practice', '#projects'], ['Contact', '#contact']]
   const closeMenu = () => setMenuOpen(false)
 
   return <header className="absolute inset-x-0 top-0 z-20 px-5 md:px-12">
@@ -151,30 +151,70 @@ function Journey() {
   </section>
 }
 function Projects() {
-  const projects = [
-    ['01', 'Individualised Education Plan', 'An anonymised sample showing how learner strengths, needs and support strategies can be organised.'],
-    ['02', 'Learning intervention resource', 'A practical example of a literacy or learning-support activity, with its intended outcomes.'],
-    ['03', 'Reflective teaching practice', 'A short reflection on adapting instruction and supporting participation in a diverse classroom.'],
+  const practiceAreas = [
+    {
+      number: '01',
+      label: 'Learner-centred teaching',
+      title: 'Individualised learning support',
+      description: 'Adapting lessons and instructional approaches to respond to learners’ individual needs, abilities and pace.',
+      detail: 'HOMESCHOOL TUTORING',
+      icon: <BookOpen size={21} strokeWidth={1.5}/>,
+    },
+    {
+      number: '02',
+      label: 'Planning for support',
+      title: 'Individualised Education Plan',
+      description: 'Developed an Individualised Education Plan during teaching practice to support a learner requiring specialised educational assistance.',
+      detail: 'TEACHING PRACTICE · 2025',
+      icon: <ClipboardList size={21} strokeWidth={1.5}/>,
+    },
+    {
+      number: '03',
+      label: 'Classroom experience',
+      title: 'Learning and engagement',
+      description: 'Experience in lesson preparation, classroom instruction, learner engagement and adapting teaching approaches for diverse abilities and needs.',
+      detail: 'SCHOOL EXPERIENCE',
+      icon: <UsersRound size={21} strokeWidth={1.5}/>,
+    },
   ]
 
-  return <section id="projects" className="section-pad bg-[#eee9df] text-[#20221c]">
+  return <section id="projects" className="relative isolate overflow-hidden bg-[#171a15] px-5 py-24 text-[#eee9df] md:px-12 md:py-32">
+    <div aria-hidden="true" className="pointer-events-none absolute -right-16 top-10 -z-10 select-none font-display text-[23rem] leading-none tracking-[-.1em] text-white/[.025]">04</div>
     <div className="container-wide">
-      <div className="flex flex-col justify-between gap-7 md:flex-row md:items-end">
-        <div><p className="eyebrow !text-[#8b684e]">04 — Selected work</p><h2 className="font-display mt-5 text-5xl leading-[1.08] tracking-[-.04em] md:text-7xl">Ideas into <em className="font-normal text-[#96765e]">practice.</em></h2></div>
-        <p className="max-w-[340px] text-sm leading-7 text-[#68665d]">A space for selected academic work and practical examples of inclusive education. Samples will be added after they have been reviewed and anonymised.</p>
+      <div className="grid gap-10 md:grid-cols-[1.1fr_.9fr] md:items-end">
+        <div>
+          <p className="eyebrow">04 — Practice in action</p>
+          <h2 className="font-display mt-6 max-w-[700px] text-5xl leading-[1.04] tracking-[-.045em] md:text-7xl">Learning made<br/><em className="font-normal text-[#c6a78c]">practical.</em></h2>
+        </div>
+        <div className="max-w-[430px] md:justify-self-end">
+          <div className="mb-6 h-px w-16 bg-[#a87958]"/>
+          <p className="text-sm leading-8 text-[#c1bdb2]">For me, educational practice is found in the everyday work of understanding learners, planning meaningful support and creating opportunities to participate.</p>
+          <p className="mt-4 text-xs uppercase tracking-[.15em] text-[#a87958]">A selection of classroom-based experience</p>
+        </div>
       </div>
-      <div className="mt-14 grid gap-4 md:grid-cols-3">
-        {projects.map(([number, title, description]) => <article key={number} className="flex min-h-[270px] flex-col border border-[#b9b0a2] bg-[#e6dfd3] p-7 transition hover:-translate-y-1 hover:bg-[#e1d7c9] md:p-8">
-          <span className="text-xs tracking-[.16em] text-[#8b684e]">{number}</span>
-          <h3 className="font-display mt-10 text-2xl leading-snug">{title}</h3>
-          <p className="mt-4 text-sm leading-7 text-[#68665d]">{description}</p>
-          <span className="mt-auto pt-8 text-[.58rem] font-semibold uppercase tracking-[.16em] text-[#8b684e]">Sample to be added</span>
+      <div className="mt-16 grid gap-4 lg:grid-cols-3">
+        {practiceAreas.map(item => <article key={item.number} className="group relative flex min-h-[350px] flex-col overflow-hidden border border-white/15 bg-[#20241d] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#a87958]/70 hover:bg-[#252920] md:p-8">
+          <div aria-hidden="true" className="absolute -right-3 top-2 font-display text-8xl leading-none text-white/[.035] transition group-hover:text-[#c6a78c]/10">{item.number}</div>
+          <div className="flex items-center justify-between">
+            <span className="text-[.62rem] tracking-[.18em] text-[#b28a6c]">{item.number} / 03</span>
+            <span className="flex h-11 w-11 items-center justify-center border border-[#a87958]/50 text-[#c6a78c] transition group-hover:bg-[#a87958] group-hover:text-[#171a15]">{item.icon}</span>
+          </div>
+          <p className="mt-12 text-[.6rem] font-semibold uppercase tracking-[.18em] text-[#a9a397]">{item.label}</p>
+          <h3 className="font-display mt-3 text-2xl leading-snug text-[#f1ece3] md:text-[1.8rem]">{item.title}</h3>
+          <p className="mt-4 text-sm leading-7 text-[#b7b3a8]">{item.description}</p>
+          <div className="mt-auto flex items-center gap-3 pt-9">
+            <span className="h-px w-7 bg-[#a87958]"/>
+            <span className="text-[.56rem] font-semibold uppercase tracking-[.16em] text-[#c6a78c]">{item.detail}</span>
+          </div>
         </article>)}
+      </div>
+      <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <p className="max-w-[560px] text-xs leading-6 text-[#918f84]">These examples reflect practical teaching experience rather than standalone projects. Learner information is kept private.</p>
+        <a href="#contact" className="inline-flex w-fit items-center gap-3 text-[.62rem] font-semibold uppercase tracking-[.17em] text-[#d1b59c] transition hover:text-white">Connect about my practice <ArrowUpRight size={14}/></a>
       </div>
     </div>
   </section>
 }
-
 function Community() {
   return <section id="community" className="relative isolate min-h-[620px] overflow-hidden bg-[#10120f] text-[#eee9df]">
     <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=2200&q=90" alt="A group of young people spending time together outdoors" className="absolute inset-0 -z-20 h-full w-full object-cover object-center"/>
