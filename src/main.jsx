@@ -16,7 +16,7 @@ function Nav() {
       <div className="hidden items-center gap-9 md:flex">
         {links.map(([label, href]) => <a key={label} href={href} className="text-[.68rem] uppercase tracking-[.18em] text-[#696b60] transition hover:text-[#282a24]">{label}</a>)}
       </div>
-      <a href="#contact" className="hidden items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] !text-white transition hover:bg-[#a87958] hover:!text-white md:flex" style={{ color: "#fff" }}>Let's connect <ArrowUpRight size={13}/></a>
+      <a href="#contact" className="hidden items-center gap-2 rounded-full bg-[#c86f4c] px-5 py-3 text-[.65rem] uppercase tracking-[.16em] text-white! transition hover:bg-[#a87958] hover:!text-white md:flex" style={{ color: "#fff" }}>Let's connect <ArrowUpRight size={13}/></a>
       <button type="button" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(open => !open)} className="rounded-full border border-[#d6d2c7] p-3 text-[#282a24] transition hover:bg-[#e8e5dc] md:hidden">
         {menuOpen ? <X size={20}/> : <Menu size={20}/>}
       </button>
@@ -114,7 +114,7 @@ function Expertise() {
 
 function Journey() {
   const items = [
-    ['Jan – Ongoing', 'Homeschool Tutor | Private Clients', 'Kitengela, Athi River and Mlolongo', 'Provided one-to-one tutoring for a Year 2 learner following the British Curriculum. Adapted teaching methods and activities to individual learning needs, supported literacy, numeracy and homework, and encouraged confidence and engagement.'],
+    ['Jan – Ongoing', 'Homeschool Tutor | Private Clients', 'Isinya, Kitengela, Athi River, Mlolongo, Syokimau, Nairobi, Kericho', 'Provided one-to-one tutoring for a Year 2 learner following the British Curriculum. Adapted teaching methods and activities to individual learning needs, supported literacy, numeracy and homework, and encouraged confidence and engagement.'],
     ['Apr – Jun 2026', 'Examination Scribe', <a href="https://www.brookhouse.ac.ke/runda-school-nairobi" target="_blank" rel="noopener noreferrer">Brookhouse International School →</a>, 'Supported examination processes by recording learners’ responses accurately, maintaining confidentiality and working with teachers and examination staff to support clear documentation and smooth assessment procedures.'],
     ['May – Aug 2025', 'Inclusive Teaching Assistant', <a href="https://sites.google.com/view/st-georges-comprehensive/?pli=1&authuser=0/" target="_blank" rel="noopener noreferrer">St. George’s Junior School →</a>, 'Supported inclusive classroom practice through assistive devices and technology, learner assessments, differentiated and visual or auditory teaching approaches, and targeted literacy activities for learners with learning disabilities. Also contributed to classroom discussions and progress reporting.'],
     ['May – Aug 2024', 'Teaching Experience', <a href="https://www.secondarykenyatta.ac.ke/" target="_blank" rel="noopener noreferrer">Kenyatta Secondary School →</a>, 'Used engaging instructional strategies and consistent behaviour-support approaches. Monitored and documented learner behaviour, communicated with parents, teachers and support staff, and collaborated with multidisciplinary teams to review progress and adjust interventions.'],
