@@ -275,7 +275,7 @@ function Contact() {
       <div className="flex flex-col justify-between gap-5 border-t border-[#d6d2c7] pt-7 text-[.6rem] uppercase tracking-[.16em] text-[#827f75] md:flex-row">
         <a href="#top" className="font-display text-xl tracking-[.08em] text-[#282a24]">OLIVIA.</a>
         <span>Special Needs Education · Kenya</span>
-        <span>© {new Date().getFullYear()} · Powered by <a href="https://joseph-workbench.netlify.app/#top" target="_blank" rel="noopener noreferrer" className="text-[#987457]"><strong>JW.</strong></a></span>
+        <span>© {new Date().getFullYear()} · Powered by <a href="https://joseph-workbench.netlify.app/#top" target="_blank" rel="noopener noreferrer" className="text-[#987457] text-[27px]"><strong>JW.</strong></a></span>
       </div>
     </div>
   </footer>
